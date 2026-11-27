@@ -1,131 +1,131 @@
 const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3.5" y1="6" x2="20.5" y2="6"></line><line x1="3.5" y1="12" x2="20.5" y2="12"></line><line x1="3.5" y1="18" x2="20.5" y2="18"></line></svg>':e==="close"?'<svg class="ui-icon-svg close-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>':e==="crown"||e==="trophy"?'<svg class="ui-icon-svg crown-svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18.5h18v2.5H3zm2.5-4L2 6.5l5.5 3 4.5-6.5 4.5 6.5 5.5-3-3.5 8h-13z"/></svg>':e==="users"?'<svg class="ui-icon-svg users-svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 3s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>':e==="trend"||e==="arrow-up-right"?'<svg class="ui-icon-svg trend-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>':e==="chart"?'<svg class="ui-icon-svg chart-svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="12" width="4.5" height="9" rx="1.2"/><rect x="9.75" y="7" width="4.5" height="14" rx="1.2"/><rect x="16.5" y="3" width="4.5" height="18" rx="1.2"/></svg>':e==="grad"?'<svg class="ui-icon-svg grad-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>':e==="connect"?'<svg class="ui-icon-svg connect-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>':e==="star"?'<svg class="ui-icon-svg star-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>':e==="home"?'<svg class="ui-icon-svg home-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>':e==="play"?'<svg class="ui-icon-svg play-svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>':e==="arrow"?'<svg class="ui-icon-svg arrow-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>':e==="down"?'<svg class="ui-icon-svg down-svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>':e==="runner"?'<svg class="ui-icon-svg runner-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="14" cy="3.5" r="2.5"/><path d="M19.5 9.5l-3.5 3.5-2.5-2.5 1-4-4.5 2-2 4.5 1.5 1 1.5-3 2.5 2.5-3 5.5-4.5-2-.5 2 5.5 2.5 3.5-6.5 3 2.5 2-3.5-1.5-1z"/></svg>':e==="bulb"?'<svg class="ui-icon-svg bulb-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 2.6 1.4 4.8 3.5 6v2a1.5 1.5 0 0 0 1.5 1.5h4a1.5 1.5 0 0 0 1.5-1.5v-2c2.1-1.2 3.5-3.4 3.5-6a7 7 0 0 0-7-7zm-2 19a1.5 1.5 0 0 0 1.5 1.5h1a1.5 1.5 0 0 0 1.5-1.5v-.5h-4v.5z"/></svg>':e==="masks"?'<svg class="ui-icon-svg masks-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 3.5C5.8 3.5 2 6.8 2 11c0 3.8 3.1 7 7.2 7.4-.2.8-.7 1.6-1.5 2.2 1.8 0 3.5-.8 4.6-2.1 4.5-.4 7.7-3.8 7.7-7.5 0-4.2-3.8-7.5-8.5-7.5zm-3.5 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm7 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm-3.5 5.5c-2 0-3.3-1-3.5-1.2l.8-1.2c.1.1 1.1.9 2.7.9s2.6-.8 2.7-.9l.8 1.2c-.2.2-1.5 1.2-3.5 1.2z"/></svg>':e==="leaf"?'<svg class="ui-icon-svg leaf-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/></svg>':e==="cup"||e==="trophy-cup"?'<svg class="ui-icon-svg cup-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4h-2V3a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v1H5a3 3 0 0 0-3 3v2a4 4 0 0 0 4 4h.6A6 6 0 0 0 11 16.9V19H8a1 1 0 0 0 0 2h8a1 1 0 0 0 0-2h-3v-2.1a6 6 0 0 0 4.4-3.9H18a4 4 0 0 0 4-4V7a3 3 0 0 0-3-3zM4 9V7a1 1 0 0 1 1-1h2v4.8A2 2 0 0 1 4 9zm16 0a2 2 0 0 1-3 1.8V6h2a1 1 0 0 1 1 1z"/></svg>':e==="flask"?'<svg class="ui-icon-svg flask-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 20L14 11V5H15V3H9V5H10V11L5 20C4.2 21.3 5.2 23 6.7 23H17.3C18.8 23 19.8 21.3 19 20ZM7.5 19L11 12.7V5H13V12.7L16.5 19H7.5Z"/></svg>':e==="chip"||e==="cpu"?'<svg class="ui-icon-svg chip-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 4v8h6V8H9zm-5 2H2v2h2v-2zm0 4H2v2h2v-2zm16-4h2v2h-2v-2zm0 4h2v2h-2v-2zm-8-12V2h2v2h-2zm-4 0V2h2v2H8zm8 0V2h2v2h-2zm-8 16v2h2v-2H8zm4 0v2h2v-2h-2zm4 0v2h2v-2h-2z"/></svg>':e==="cloud"?'<svg class="ui-icon-svg cloud-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>':e==="gear"?'<svg class="ui-icon-svg gear-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84c-.24 0-.45.17-.48.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>':e==="wifi"?'<svg class="ui-icon-svg wifi-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4C7.31 4 3.07 5.9 0 8.98L12 21 24 8.98A16.88 16.88 0 0 0 12 4zm0 4.5c3.27 0 6.27 1.24 8.54 3.29L12 20.3 3.46 11.79C5.73 9.74 8.73 8.5 12 8.5z"/></svg>':e==="vr"?'<svg class="ui-icon-svg vr-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 5H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h4.5l2-2h3l2 2H20c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm-12 8c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm8 0c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/></svg>':e==="soldering"||e==="tools"?'<svg class="ui-icon-svg soldering-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>':e==="bot"||e==="robot"?'<svg class="ui-icon-svg bot-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.39-1 1.73V7h4a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3h4V5.73A2 2 0 0 1 10 4a2 2 0 0 1 2-2zm-3 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm-6 6h6v-1.5H9V16z"/></svg>':e==="prev"?'<svg class="ui-icon-svg prev-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>':e==="next"?'<svg class="ui-icon-svg next-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>':e==="industry"?'<svg class="ui-icon-svg industry-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-8 14H7v-2h4v2zm0-4H7v-2h4v2zm0-4H7V7h4v2zm6 8h-4v-2h4v2zm0-4h-4v-2h4v2zm0-4h-4V7h4v2z"/></svg>':e==="calendar"||e==="event"?'<svg class="ui-icon-svg calendar-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5zm2 4h5v5H7v-5z"/></svg>':e==="pin"||e==="location"?'<svg class="ui-icon-svg pin-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>':e==="clock"||e==="time"?'<svg class="ui-icon-svg clock-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>':e==="grid"||e==="all-apps"?'<svg class="ui-icon-svg grid-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>':e==="ps-trophy-laurel"?'<svg class="ui-icon-svg ps-trophy-svg" width="66" height="66" viewBox="0 0 72 72" fill="none" aria-hidden="true"><path d="M22 49C17.5 42 16 33 18.5 22C19.5 26.5 22.5 30 26 31M19 25C17 18.5 20.5 13.5 26.5 11C25.5 16 28 20 31 22M21 37C17 32.5 17 26.5 21 21C23 25 26 27 29.5 28M24 45C20.5 41 20 35 24 30C27 34 29.5 36.5 33.5 37.5" stroke="#f6ce62" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 49C54.5 42 56 33 53.5 22C52.5 26.5 49.5 30 46 31M53 25C55 18.5 51.5 13.5 45.5 11C46.5 16 44 20 41 22M51 37C55 32.5 55 26.5 51 21C49 25 46 27 42.5 28M48 45C51.5 41 52 35 48 30C45 34 42.5 36.5 38.5 37.5" stroke="#f6ce62" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><rect x="29" y="52" width="14" height="4.5" rx="1.5" fill="#f8d675"/><path d="M32.5 44H39.5V52H32.5V44Z" fill="#e5af30"/><path d="M26 19H46V31C46 36.5 41.5 41 36 41C30.5 41 26 36.5 26 31V19Z" fill="url(#trophyCupGold)"/><path d="M26 22C21.5 22 19 25.5 19 29.5C19 33.5 22.5 36 26 36M46 22C50.5 22 53 25.5 53 29.5C53 33.5 49.5 36 46 36" stroke="#f6ce62" stroke-width="2.6" stroke-linecap="round"/><path d="M36 23.5L37.4 26.3L40.5 26.7L38.2 28.9L38.8 32L36 30.5L33.2 32L33.8 28.9L31.5 26.7L34.6 26.3L36 23.5Z" fill="#01331f"/><defs><linearGradient id="trophyCupGold" x1="26" y1="19" x2="46" y2="41" gradientUnits="userSpaceOnUse"><stop stop-color="#fff4b8"/><stop offset="0.35" stop-color="#f8cf5d"/><stop offset="1" stop-color="#cc8f1a"/></linearGradient></defs></svg>':e==="ps-users"?'<svg class="ui-icon-svg ps-card-icon-svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="7" r="3.2"/><path d="M12 11.6C9.1 11.6 6.5 13.1 6.5 15.6V17.5H17.5V15.6C17.5 13.1 14.9 11.6 12 11.6Z"/><circle cx="6" cy="9.2" r="2.3"/><path d="M6 12.6C4.8 12.6 3 13.6 3 15.1V16.6H5.2V15.3C5.4 14.3 6.1 13.4 7.2 12.8C6.8 12.7 6.4 12.6 6 12.6Z"/><circle cx="18" cy="9.2" r="2.3"/><path d="M18 12.6C17.6 12.6 17.2 12.7 16.8 12.8C17.9 13.4 18.6 14.3 18.8 15.3V16.6H21V15.1C21 13.6 19.2 12.6 18 12.6Z"/></svg>':e==="ps-chart"?'<svg class="ui-icon-svg ps-card-icon-svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="14" width="4.4" height="7.2" rx="1.2"/><rect x="9.8" y="10" width="4.4" height="11.2" rx="1.2"/><rect x="16.6" y="6" width="4.4" height="15.2" rx="1.2"/><path d="M4.5 10.5L14 3M14 3H9M14 3V8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>':e==="ps-diploma"?'<svg class="ui-icon-svg ps-card-icon-svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3.5C4 2.7 4.7 2 5.5 2H18.5C19.3 2 20 2.7 20 3.5V16.5C20 17.3 19.3 18 18.5 18H5.5C4.7 18 4 17.3 4 16.5V3.5Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="7.5" y1="6.5" x2="16.5" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="7.5" y1="10.2" x2="13.5" y2="10.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="7.5" y1="13.8" x2="11.5" y2="13.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16.5" cy="15.5" r="3.2" fill="currentColor"/><path d="M15 18L14 22L16.5 20.5L19 22L18 18" fill="currentColor"/></svg>':e==="ps-briefcase"?'<svg class="ui-icon-svg ps-card-icon-svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 4.5V3C9 2.45 9.45 2 10 2H14C14.55 2 15 2.45 15 3V4.5H20C21.1 4.5 22 5.4 22 6.5V11H2V6.5C2 5.4 2.9 4.5 4 4.5H9ZM10.8 3.8H13.2V4.5H10.8V3.8ZM2 12.8V18.5C2 19.6 2.9 20.5 4 20.5H20C21.1 20.5 22 19.6 22 18.5V12.8H13.5V14.5C13.5 14.9 13.1 15.2 12.8 15.2H11.2C10.9 15.2 10.5 14.9 10.5 14.5V12.8H2Z"/></svg>':e==="ps-building"?'<svg class="ui-icon-svg ps-bar-icon-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L2 7V9H22V7L12 2ZM4 11V19H7V11H4ZM9.5 11V19H12.5V11H9.5ZM15 11V19H18V11H15ZM2 21V23H22V21H2Z"/></svg>':e==="ps-support"?'<svg class="ui-icon-svg ps-bar-icon-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 13C17.9 13 21 13.7 21 15.2V17H12V15.2C12 13.7 15.1 13 16.5 13ZM16.5 11.5C15.1 11.5 14 10.4 14 9C14 7.6 15.1 6.5 16.5 6.5C17.9 6.5 19 7.6 19 9C19 10.4 17.9 11.5 16.5 11.5ZM7.5 12C9.4 12 13 13 13 15V17H2V15C2 13 5.6 12 7.5 12ZM7.5 10.5C5.8 10.5 4.5 9.2 4.5 7.5C4.5 5.8 5.8 4.5 7.5 4.5C9.2 4.5 10.5 5.8 10.5 7.5C10.5 9.2 9.2 10.5 7.5 10.5Z"/></svg>':e==="ps-bulb"?'<svg class="ui-icon-svg ps-bar-icon-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9C5 11.4 6.2 13.5 8 14.7V17C8 17.6 8.4 18 9 18H15C15.6 18 16 17.6 16 17V14.7C17.8 13.5 19 11.4 19 9C19 5.1 15.9 2 12 2ZM9 20C9 20.6 9.4 21 10 21H14C14.6 21 15 20.6 15 20V19H9V20Z"/></svg>':e==="ps-handshake"?'<svg class="ui-icon-svg ps-bar-icon-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 4.2C17.4 3.8 16.7 3.8 16.3 4.2L12.5 8L11.7 7.2C11.5 7 11.2 6.9 10.9 6.9C10.6 6.9 10.3 7 10.1 7.2L6.2 11.1C6 11.3 5.9 11.6 5.9 11.9C5.9 12.2 6 12.5 6.2 12.7L7.6 14.1L3.2 18.5C2.8 18.9 2.8 19.6 3.2 20C3.6 20.4 4.3 20.4 4.7 20L9.1 15.6L10.5 17C10.7 17.2 11 17.3 11.3 17.3C11.6 17.3 11.9 17.2 12.1 17L19.8 9.3C20.2 8.9 20.2 8.2 19.8 7.8L17.8 4.2ZM15.5 11.8L14.1 13.2L12.7 11.8L14.1 10.4L15.5 11.8Z"/></svg>':`<span class="ui-icon" aria-hidden="true">${{book:"▤",building:"▥",quality:"✓",brief:"▣",compass:"◉",phone:"☎",gift:"◇"}[e]||"◆"}</span>`,i=e=>({agri:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-9"/><path d="M12 13c0-4.97 4.03-9 9-9 0 4.97-4.03 9-9 9Z"/><path d="M12 13C12 8.03 7.97 4 3 4c0 4.97 4.03 9 9 9Z"/></svg>',biomed:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H7l2-4 3 8 2-4h6.78"/></svg>',biotech:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8 8 8"/><path d="m9 5 10 10"/><path d="m5 9 10 10"/><circle cx="6" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><path d="m16 8-8 8"/></svg>',civil:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16"/><path d="M6 18v-8"/><path d="M10 18v-8"/><path d="M14 18v-8"/><path d="M18 18v-8"/><path d="m3 10 9-7 9 7"/><path d="M2 22h20"/></svg>',cse:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="12" x="3" y="4" rx="2"/><line x1="2" x2="22" y1="20" y2="20"/></svg>',eee:'<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h8l-1 8 11-12h-8l1-8Z"/></svg>',ece:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.93 19.07a10 10 0 0 1 0-14.14"/><path d="M7.76 16.24a6 6 0 0 1 0-8.48"/><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.48"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>',food:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"/></svg>',it:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>',mech:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',aids:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"/></svg>',aiml:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="5" y="5" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v4"/><path d="M15 1v4"/><path d="M9 19v4"/><path d="M15 19v4"/><path d="M1 9h4"/><path d="M1 15h4"/><path d="M19 9h4"/><path d="M19 15h4"/></svg>',cyber:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect width="6" height="5" x="9" y="10" rx="1"/><path d="M10 10V8a2 2 0 0 1 4 0v2"/></svg>',vlsi:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><path d="M4 9H2"/><path d="M4 15H2"/><path d="M22 9h-2"/><path d="M22 15h-2"/><path d="M9 4V2"/><path d="M15 4V2"/><path d="M9 22v-2"/><path d="M15 22v-2"/></svg>',lightning:'<svg width="18" height="18" viewBox="0 0 24 24" fill="#003c24"><path d="M13 2 3 14h8l-1 8 11-12h-8l1-8Z"/></svg>',chart:'<svg width="20" height="20" viewBox="0 0 24 24" fill="#cca01d"><rect x="3" y="12" width="4" height="8" rx="1"/><rect x="10" y="7" width="4" height="13" rx="1"/><rect x="17" y="3" width="4" height="17" rx="1"/></svg>',grad:'<svg width="26" height="26" viewBox="0 0 24 24" fill="#00472b"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>'})[e]||"<span>◆</span>",r=e=>({eye:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',target:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.2"/><path d="m15.5 8.5 5-5M16 3.5h4.5V8"/></svg>',spark:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2Z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></svg>',compass:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3 5.3-2.3Z"/></svg>',arrow:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>',education:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 12.2V16c2.5 2.5 7.5 2.5 10 0v-3.8M21 10v6"/></svg>'})[e]||"",a=[["B.Tech - Agricultural Engineering","Sustainable solutions for a better tomorrow","agri"],["B.Tech - Artificial Intelligence and Data Science","From data to real-world impact","aids"],["B.Tech - Artificial Intelligence and Machine Learning","Building intelligent systems","aiml"],["B.E - Biomedical Engineering","Technology for healthier lives","biomed"],["B.Tech - Biotechnology","Innovating for a brighter future","biotech"],["B.E - Civil Engineering","Building resilient infrastructure","civil"],["B.E - Computer Science and Engineering","Driving the digital transformation","cse"],["B.E - Computer Science and Engineering (Cyber Security)","Securing the digital tomorrow","cyber"],["B.E - Electrical and Electronics Engineering","Powering the future","eee"],["B.E - Electronics and Communication Engineering","Connecting ideas to possibilities","ece"],["B.Tech - Food Technology","Innovating for healthy tomorrow","food"],["B.Tech - Information Technology","Shaping a smarter world","it"],["B.E - Mechanical Engineering","Engineering what moves the world","mech"],["B.E - Electronics Engineering (VLSI Design & Technology)","Designing the next generation","vlsi"]],o=[["M.E - Computer Science and Engineering","Advanced computing and machine intelligence","cse"],["M.E - VLSI Design","Next-generation semiconductor architectures","vlsi"],["M.E - CAD/CAM","Automated digital manufacturing & robotics","mech"],["M.E - Embedded System Technologies","Smart edge devices & connected IoT","aiml"],["M.E - Structural Engineering","Resilient modern infrastructure design","civil"],["M.Tech - Food Technology","Advanced food processing, safety and innovation","food"],["M.Tech - Farm Machinery","Advanced farm mechanisation and precision agriculture","agri"]],l=[{code:"AGRI",degree:"B.Tech",name:"Agricultural Engineering",fullName:"B.Tech - Agricultural Engineering",desc:"Smart farming, precision irrigation, agro-machinery automation and sustainable food systems.",duration:"4 Years",img:"/assets/images/category/cat1.webp",deptSlug:"agricultural-engineering"},{code:"AI and DS",degree:"B.Tech",name:"Artificial Intelligence and Data Science",fullName:"B.Tech - Artificial Intelligence and Data Science",desc:"Mathematical foundations, predictive modeling, big data analytics, neural computing and data engineering.",duration:"4 Years",img:"/assets/images/course/3.webp",deptSlug:"artificial-intelligence-and-data-science"},{code:"AI and ML",degree:"B.Tech",name:"Artificial Intelligence and Machine Learning",fullName:"B.Tech - Artificial Intelligence and Machine Learning",desc:"Deep learning architectures, computer vision, generative AI algorithms, NLP and intelligent robotics.",duration:"4 Years",img:"/assets/images/category/cat5.webp",deptSlug:"artificial-intelligence-and-machine-learning"},{code:"BME",degree:"B.E",name:"Biomedical Engineering",fullName:"B.E - Biomedical Engineering",desc:"Medical instrumentation, physiological monitoring, biomaterials, diagnostic imaging and assistive healthcare robotics.",duration:"4 Years",img:"/assets/images/category/cat2.webp",deptSlug:"biomedical-engineering"},{code:"BIOTECH",degree:"B.Tech",name:"Biotechnology",fullName:"B.Tech - Biotechnology",desc:"Molecular science, bioprocessing, genetic engineering, industrial microbiology, downstream separation and bioinformatics.",duration:"4 Years",img:"/assets/images/category/cat3.webp",deptSlug:"biotechnology"},{code:"CIVIL",degree:"B.E",name:"Civil Engineering",fullName:"B.E - Civil Engineering",desc:"Smart structural analysis, geotechnical design, green building technology, BIM and environmental hydraulics.",duration:"4 Years",img:"/assets/images/category/cat4.webp",deptSlug:"civil-engineering"},{code:"CSE",degree:"B.E",name:"Computer Science and Engineering",fullName:"B.E - Computer Science and Engineering",desc:"Core computer science foundations, intelligent algorithms, cloud computing, data structures and enterprise systems.",duration:"4 Years",img:"/assets/images/category/cat5.webp",deptSlug:"computer-science-and-engineering"},{code:"CYBER",degree:"B.E",name:"Computer Science and Engineering (Cyber Security)",fullName:"B.E - Computer Science and Engineering (Cyber Security)",desc:"Digital forensics, ethical hacking, cryptographic protocols, cloud security frameworks and SOC threat intelligence.",duration:"4 Years",img:"/assets/images/course/3.webp",deptSlug:"cyber-security"},{code:"EEE",degree:"B.E",name:"Electrical and Electronics Engineering",fullName:"B.E - Electrical and Electronics Engineering",desc:"Power systems, smart grid architectures, electric mobility, renewable energy conversion and industrial drives.",duration:"4 Years",img:"/assets/images/category/cat6.webp",deptSlug:"electrical-and-electronics"},{code:"ECE",degree:"B.E",name:"Electronics and Communication Engineering",fullName:"B.E - Electronics and Communication Engineering",desc:"5G RF communications, embedded IoT systems, digital signal processing, microelectronics and modern telecommunication.",duration:"4 Years",img:"/assets/images/category/cat7.webp",deptSlug:"electronics-and-communication"},{code:"FOOD",degree:"B.Tech",name:"Food Technology",fullName:"B.Tech - Food Technology",desc:"Food preservation, dairy processing, industrial packaging, safety certifications and precision nutrition formulation.",duration:"4 Years",img:"/assets/images/category/cat8.webp",deptSlug:"food-technology"},{code:"IT",degree:"B.Tech",name:"Information Technology",fullName:"B.Tech - Information Technology",desc:"Full-stack software engineering, cloud networking, DevOps automation, enterprise database systems and cyber infrastructure.",duration:"4 Years",img:"/assets/images/course/3.webp",deptSlug:"information-technology"},{code:"MECH",degree:"B.E",name:"Mechanical Engineering",fullName:"B.E - Mechanical Engineering",desc:"Computational mechanics, thermodynamics, additive manufacturing, automotive engineering and advanced robotics.",duration:"4 Years",img:"/assets/images/course/6.webp",deptSlug:"mechanical-engineering"},{code:"VLSI",degree:"B.E",name:"Electronics Engineering (VLSI Design and Technology)",fullName:"B.E - Electronics Engineering (VLSI Design and Technology)",desc:"Semiconductor design, CMOS digital/analog ICs, FPGA synthesis, physical design verification and System-on-Chip (SoC).",duration:"4 Years",img:"/assets/images/category/cat7.webp",deptSlug:"vlsi-design"}],d=[{code:"M-CSE",degree:"M.E",name:"Computer Science and Engineering",fullName:"M.E - Computer Science and Engineering",desc:"Advanced algorithms, machine learning research, distributed cloud systems and high-performance computing.",duration:"2 Years",intake:"18",img:"/assets/images/category/cat5.webp",deptSlug:"computer-science-and-engineering",tags:["Autonomous R2025","Intake: 18","Distributed Cloud","Research Lab"]},{code:"M-VLSI",degree:"M.E",name:"VLSI Design",fullName:"M.E - VLSI Design",desc:"Advanced semiconductor microelectronics, ASIC design flows, physical synthesis, low-power VLSI and SoC testing.",duration:"2 Years",intake:"18",img:"/assets/images/category/cat7.webp",deptSlug:"vlsi-design",tags:["Autonomous R2025","Intake: 18","ASIC Microelectronics","FPGA Synthesis"]},{code:"M-CAD",degree:"M.E",name:"CAD/CAM",fullName:"M.E - CAD/CAM",desc:"Advanced computer-aided design, generative modeling, CNC automation, finite element simulation and precision tooling.",duration:"2 Years",intake:"18",img:"/assets/images/course/6.webp",deptSlug:"mechanical-engineering",tags:["Autonomous R2025","Intake: 18","Generative Design","CNC Automation"]},{code:"M-EMB",degree:"M.E",name:"Embedded System Technologies",fullName:"M.E - Embedded System Technologies",desc:"Real-time operating systems (RTOS), IoT architectures, ARM microcontrollers, automotive electronics and firmware engineering.",duration:"2 Years",intake:"18",img:"/assets/images/category/cat6.webp",deptSlug:"electrical-and-electronics",tags:["Autonomous R2025","Intake: 18","RTOS & ARM","IoT Architectures"]},{code:"M-STR",degree:"M.E",name:"Structural Engineering",fullName:"M.E - Structural Engineering",desc:"Advanced earthquake-resistant design, prestressed concrete, smart materials, tall structures and structural health monitoring.",duration:"2 Years",intake:"18",img:"/assets/images/category/cat4.webp",deptSlug:"civil-engineering",tags:["Autonomous R2025","Intake: 18","Earthquake Design","Tall Structures"]},{code:"M-FOOD",degree:"M.Tech",name:"Food Technology",fullName:"M.Tech - Food Technology",desc:"Advanced food processing technologies, biopolymers, food biotechnology, functional food development and global quality systems.",duration:"2 Years",intake:"18",img:"/assets/images/category/cat8.webp",deptSlug:"food-technology",tags:["Autonomous R2025","Intake: 18","Advanced Biopolymers","Global Quality"]},{code:"M-FARM",degree:"M.Tech",name:"Farm Machinery",fullName:"M.Tech - Farm Machinery",desc:"Advanced agricultural power machinery, precision agro-robotics, bio-energy engineering and automated harvesting systems.",duration:"2 Years",intake:"18",img:"/assets/images/category/cat1.webp",deptSlug:"agricultural-engineering",tags:["Autonomous R2025","Intake: 18","Precision Machinery","Bio-Energy"]}],c=`<div class="programme-bottom-banner reveal"><div class="bottom-banner-cap">${i("grad")}</div><div class="bottom-banner-text"><h4>Choose a programme.</h4><p>Shape a better tomorrow.</p></div><div class="bottom-banner-line"></div></div>`,t={"Agricultural Engineering":{courses:[["B.E - Agricultural Engineering","60"],["M.Tech - Farm Machinery","18"]],overview:"The department of Agricultural Engineering was started in Sri Shakthi Institute of Engineering and Technology (SSIET), Coimbatore, in 2015. The Chairman, Dr. S Thangavelu, is himself an Agricultural Engineer and a Ph. D. degree holder in Bio Energy from Tamil Nadu Agricultural University (TNAU), Coimbatore, and worked as a faculty for 28 years in TNAU. During the past years, the department has been in the journey with SSIET to fulfil the motto, ‘Powering the Youth, Empowering the Nation’. The department offers B. E. Agriculture Engineering, focussing on widening the practical knowledge of the students thus encouraging them to solve different practical difficulties in small-landholdings. Well-qualified faculty members are the strength of the department. The department constitutes experienced and dedicated faculty and supporting staff members with excellent academic research and industrial work experience to promote research and intervention in the existing methods. Presently, the faculty consists of experts from farm machinery and power, soil and water conservation engineering, agricultural processing, civil engineering, mechanical engineering, food technology and agriculture. Further, the practical knowledge gained by them during practical field works and industrial visits has been added advantage for new technology and innovations. The department is new in offering the degree program in the institute. Despite, about 30 students have been graduated during 2019 from the department and are well placed. At present there are 375 students are admitted in the degree program, and the department is envisage more students in the future.",sections:{"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2653261981</td>
-                <td class="center-align">1-456603189</td>
-                <td><strong>Dr.Ibrahim Sheriff K A</strong></td>
-                <td>Professor</td>
-                <td>UG-Agricultural Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/ibrahim-sheriff.webp" alt="Dr.Ibrahim Sheriff K A" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2655821995</td>
-                <td class="center-align">1-44024258070</td>
-                <td><strong>Dr.Vijay Aravinth K</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Agricultural Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/vijay-aravinth.webp" alt="Dr.Vijay Aravinth K" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2678731996</td>
-                <td class="center-align">1-7602353714</td>
-                <td><strong>Mr.Mohammed Thousiff S</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Agricultural Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/mohammed-thousiff.webp" alt="Mr.Mohammed Thousiff S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2664721989</td>
-                <td class="center-align">1-2292695694</td>
-                <td><strong>Mr.Muthusamy K</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Agricultural Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/muthusamy.webp" alt="Mr.Muthusamy K" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2691781981</td>
-                <td class="center-align">1-38102668142</td>
-                <td><strong>Mrs.Priyanka R</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Agricultural Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/priyanka.webp" alt="Mrs.Priyanka R" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2694772000</td>
-                <td class="center-align">1-43781638268</td>
-                <td><strong>Ms.Srijavijayalakshmi A</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Agricultural Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/srijavijayalakshmi.webp" alt="Ms.Srijavijayalakshmi A" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2677542000</td>
-                <td class="center-align">1-43727589118</td>
-                <td><strong>Ms.Durga G</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Agricultural Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/durga.webp" alt="Ms.Durga G" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2672311999</td>
-                <td class="center-align">1-47950476362</td>
-                <td><strong>Mrs.Saranya J</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-General Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/saranya.webp" alt="Mrs.Saranya J" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2699892000</td>
-                <td class="center-align">1-44716276390</td>
-                <td><strong>Ms.Poojha J</strong></td>
-                <td>Assistant Professor</td>
-                <td>PG-Farm Machinery</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/poojha.webp" alt="Ms.Poojha J" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2688101995</td>
-                <td class="center-align">1-44967602972</td>
-                <td><strong>Dr.Kommanaboyina Raju Yadav</strong></td>
-                <td>Assistant Professor</td>
-                <td>PG-Farm Machinery</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/agri_faculty_photos/raju-yadav.webp" alt="Dr.Kommanaboyina Raju Yadav" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2653261981</td>
+              <td class="center-align">1-456603189</td>
+              <td>Dr Ibrahim Sheriff K A</td>
+              <td>Professor</td>
+              <td>UG-Agricultural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/ibrahim-sheriff.webp" alt="Dr Ibrahim Sheriff K A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2655821995</td>
+              <td class="center-align">1-44024258070</td>
+              <td>Dr Vijay Aravinth K</td>
+              <td>Assistant Professor</td>
+              <td>UG-Agricultural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/vijay-aravinth.webp" alt="Dr Vijay Aravinth K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2678731996</td>
+              <td class="center-align">1-7602353714</td>
+              <td>Mr Mohammed Thousiff S</td>
+              <td>Assistant Professor</td>
+              <td>UG-Agricultural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/mohammed-thousiff.webp" alt="Mr Mohammed Thousiff S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2664721989</td>
+              <td class="center-align">1-2292695694</td>
+              <td>Mr Muthusamy K</td>
+              <td>Assistant Professor</td>
+              <td>UG-Agricultural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/muthusamy.webp" alt="Mr Muthusamy K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2691781981</td>
+              <td class="center-align">1-38102668142</td>
+              <td>Mrs Priyanka R</td>
+              <td>Assistant Professor</td>
+              <td>UG-Agricultural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/priyanka.webp" alt="Mrs Priyanka R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2694772000</td>
+              <td class="center-align">1-43781638268</td>
+              <td>Ms Srijavijayalakshmi A</td>
+              <td>Assistant Professor</td>
+              <td>UG-Agricultural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/srijavijayalakshmi.webp" alt="Ms Srijavijayalakshmi A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2677542000</td>
+              <td class="center-align">1-43727589118</td>
+              <td>Ms Durga G</td>
+              <td>Assistant Professor</td>
+              <td>UG-Agricultural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/durga.webp" alt="Ms Durga G" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2672311999</td>
+              <td class="center-align">1-47950476362</td>
+              <td>Mrs Saranya J</td>
+              <td>Assistant Professor</td>
+              <td>UG-General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/saranya.webp" alt="Mrs Saranya J" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2699892000</td>
+              <td class="center-align">1-44716276390</td>
+              <td>Ms Poojha J</td>
+              <td>Assistant Professor</td>
+              <td>PG-Farm Machinery</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/poojha.webp" alt="Ms Poojha J" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2688101995</td>
+              <td class="center-align">1-44967602972</td>
+              <td>Dr Kommanaboyina Raju Yadav</td>
+              <td>Assistant Professor</td>
+              <td>PG-Farm Machinery</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/agri_faculty_photos/raju-yadav.webp" alt="Dr Kommanaboyina Raju Yadav" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"Why Agricultural Engineering at SIET":`
         <h2>Why Agricultural Engineering at SIET</h2>
@@ -254,340 +254,340 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
       `}},"Artificial Intelligence and Data Science":{courses:[["B.Tech - Artificial Intelligence and Data Science","240"]],overview:'<p>Artificial Intelligence and Data Science was established in 2021 with the aim of enabling students to acquire specialized knowledge. This Department offers a 4 year B.Tech (Artificial Intelligence and Data Science) Programme. It has a heartfelt team of dedicated faculty members with a sound knowledge in various areas and has the state-of-art facilities for various laboratories and supports smart class learning.</p><p style="margin-top: 16px;">The job market for data science and AI professionals is booming across the world, making it a desirable career choice. AI engineers and data scientists are both intertwined job roles and have the potential to help a professional leverage rewarding career growth opportunities.</p>',sections:{"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2631551976</td>
-                <td class="center-align">1-4533208180</td>
-                <td><strong>Dr.V.Kamalaveni</strong></td>
-                <td>Professor & Head</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/kamalaveni-v-vanji-gounder.webp" alt="Dr.V.Kamalaveni" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2635961981</td>
-                <td class="center-align">1-3358044470</td>
-                <td><strong>Dr.Bala Kumar Natarajan</strong></td>
-                <td>Associate Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/bala-kumar-natarajan.webp" alt="Dr.Bala Kumar Natarajan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2626041983</td>
-                <td class="center-align">1-723065185</td>
-                <td><strong>Dr.Buvaneswaran Balamani</strong></td>
-                <td>Associate Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/buvaneswaran-balamani.webp" alt="Dr.Buvaneswaran Balamani" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631986</td>
-                <td class="center-align">1-3654896415</td>
-                <td><strong>Dr.Dhashinamoorthy Thavamani</strong></td>
-                <td>Associate Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/dhashinamoorthy-thavamani.webp" alt="Dr.Dhashinamoorthy Thavamani" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941993</td>
-                <td class="center-align">1-1406772315</td>
-                <td><strong>Mrs.Ambika</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/ambika.webp" alt="Mrs.Ambika" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2677491992</td>
-                <td class="center-align">1-3698712520</td>
-                <td><strong>Mr.Barath Kumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/barath-kumar.webp" alt="Mr.Barath Kumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2628821998</td>
-                <td class="center-align">1-43381987080</td>
-                <td><strong>Mr.Dhinaharan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/dhinaharan.webp" alt="Mr.Dhinaharan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2627292001</td>
-                <td class="center-align">1-11622715940</td>
-                <td><strong>Mrs.M.Dhivya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/dhivya-m.webp" alt="Mrs.M.Dhivya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2665862000</td>
-                <td class="center-align">1-43381753530</td>
-                <td><strong>Mrs.S.P.Dhivya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/dhivya-sp.webp" alt="Mrs.S.P.Dhivya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2616991996</td>
-                <td class="center-align">1-44049412940</td>
-                <td><strong>Ms.Gayathiri</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/gayathiri.webp" alt="Ms.Gayathiri" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2624681995</td>
-                <td class="center-align">1-44749288875</td>
-                <td><strong>Mrs.S.Geethanjali</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/geethanjali-s.webp" alt="Mrs.S.Geethanjali" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2633561995</td>
-                <td class="center-align">1-43381753905</td>
-                <td><strong>Ms.J.Hari Priya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/hari-priya-j.webp" alt="Ms.J.Hari Priya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td class="center-align">2694991997</td>
-                <td class="center-align">1-44749287925</td>
-                <td><strong>Mr.Jayabala Surya Narayana Moorthy</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/jayabala-surya-narayana-moorthy.webp" alt="Mr.Jayabala Surya Narayana Moorthy" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">14</td>
-                <td class="center-align">2632322004</td>
-                <td class="center-align">1-44749289125</td>
-                <td><strong>Mr.Krishna Satheesh</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/krishna-satheesh.webp" alt="Mr.Krishna Satheesh" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">15</td>
-                <td class="center-align">2614141989</td>
-                <td class="center-align">1-44123595220</td>
-                <td><strong>Mrs.M.Logeshwari</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/logeshwari-m.webp" alt="Mrs.M.Logeshwari" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">16</td>
-                <td class="center-align">2619301978</td>
-                <td class="center-align">1-45332080555</td>
-                <td><strong>Mr.Mayank Chauhan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/mayank-chauhan.webp" alt="Mr.Mayank Chauhan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">17</td>
-                <td class="center-align">2624761994</td>
-                <td class="center-align">1-4795532275</td>
-                <td><strong>Mr.Mugesh Chandran</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/mugesh-chandran.webp" alt="Mr.Mugesh Chandran" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">18</td>
-                <td class="center-align">2696692000</td>
-                <td class="center-align">1-44748929615</td>
-                <td><strong>Mrs.Priya Dharshini Rajan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/priya-dharshini-rajan.webp" alt="Mrs.Priya Dharshini Rajan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">19</td>
-                <td class="center-align">2662342004</td>
-                <td class="center-align">1-44073171810</td>
-                <td><strong>Mrs.Priya Rajaendran</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/priya-rajaendran.webp" alt="Mrs.Priya Rajaendran" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">20</td>
-                <td class="center-align">2672221994</td>
-                <td class="center-align">1-46907261560</td>
-                <td><strong>Mrs.Revathi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/revathi.webp" alt="Mrs.Revathi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">21</td>
-                <td class="center-align">2620762007</td>
-                <td class="center-align">1-46905827860</td>
-                <td><strong>Mrs.Samlin Jenifer</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/samlin-jenifer.webp" alt="Mrs.Samlin Jenifer" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">22</td>
-                <td class="center-align">2659611994</td>
-                <td class="center-align">1-44816211555</td>
-                <td><strong>Ms.A.Sangamithara</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/sangamithara-a.webp" alt="Ms.A.Sangamithara" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">23</td>
-                <td class="center-align">2622412000</td>
-                <td class="center-align">1-4647070190</td>
-                <td><strong>Mrs.Saranya Devi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/saranya-devi.webp" alt="Mrs.Saranya Devi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">24</td>
-                <td class="center-align">2655071994</td>
-                <td class="center-align">1-47948889395</td>
-                <td><strong>Mrs.Saranya Subaramani</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/saranya-subaramani.webp" alt="Mrs.Saranya Subaramani" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">25</td>
-                <td class="center-align">2677481994</td>
-                <td class="center-align">1-12145504765</td>
-                <td><strong>Mrs.Sini Prabhakar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/sini-prabhakar.webp" alt="Mrs.Sini Prabhakar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">26</td>
-                <td class="center-align">2654391995</td>
-                <td class="center-align">1-2299912275</td>
-                <td><strong>Ms.Sivadharsini</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/sivadharsini.webp" alt="Ms.Sivadharsini" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">27</td>
-                <td class="center-align">2660932001</td>
-                <td class="center-align">1-44072931060</td>
-                <td><strong>Mrs.Subhasri Selvaraj</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/subhasri-selvaraj.webp" alt="Mrs.Subhasri Selvaraj" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">28</td>
-                <td class="center-align">2646841997</td>
-                <td class="center-align">1-9316597230</td>
-                <td><strong>Ms.Swetha</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/swetha.webp" alt="Ms.Swetha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">29</td>
-                <td class="center-align">2654562005</td>
-                <td class="center-align">1-45332080565</td>
-                <td><strong>Mr.Vijayakumar Bala Subaramani</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Data Science</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aids-faculty-images/vijayakumar-bala-subaramani.webp" alt="Mr.Vijayakumar Bala Subaramani" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2642801987</td>
+              <td class="center-align">1-44734831117</td>
+              <td>MRS. AMBIKA</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/ambika.webp" alt="MRS. AMBIKA" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2644402008</td>
+              <td class="center-align">1-4611265194</td>
+              <td>MR. BALA KUMAR NATARAJAN</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/bala-kumar-natarajan.webp" alt="MR. BALA KUMAR NATARAJAN" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2651101999</td>
+              <td class="center-align">1-43988376039</td>
+              <td>MR. BARATH KUMAR</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/barath-kumar.webp" alt="MR. BARATH KUMAR" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2633681990</td>
+              <td class="center-align">1-47948811992</td>
+              <td>MR. BUVANESHWARAN BALAMANI</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/buvaneswaran-balamani.webp" alt="MR. BUVANESHWARAN BALAMANI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2679531980</td>
+              <td class="center-align">1-44069539544</td>
+              <td>DR. DHASHINAMOORTY THAVAMANI</td>
+              <td>ASSOCIATE PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/dhashinamoorthy-thavamani.webp" alt="DR. DHASHINAMOORTY THAVAMANI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2650361989</td>
+              <td class="center-align">1-46885493867</td>
+              <td>MRS. DHIVYA S P</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/dhivya-sp.webp" alt="MRS. DHIVYA S P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2634531999</td>
+              <td class="center-align">1-44119879048</td>
+              <td>MS. DHIVYA M</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/dhivya-m.webp" alt="MS. DHIVYA M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2692671989</td>
+              <td class="center-align">1-46907262534</td>
+              <td>MRS. GEETHANJALI S</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/geethanjali-s.webp" alt="MRS. GEETHANJALI S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2639021997</td>
+              <td class="center-align">1-44119733918</td>
+              <td>MS. HARI PRIYA J</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/hari-priya-j.webp" alt="MS. HARI PRIYA J" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2617842002</td>
+              <td class="center-align">1-46883431170</td>
+              <td>MR. JAYABALA SURYA NARAYANA MOORTHY</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/jayabala-surya-narayana-moorthy.webp" alt="MR. JAYABALA SURYA NARAYANA MOORTHY" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2639661971</td>
+              <td class="center-align">1-44743966408</td>
+              <td>DR . KAMALAVENI V VANJI GOUNDER</td>
+              <td>PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2630931996</td>
+              <td class="center-align">1-47948636289</td>
+              <td>MRS. KRISHNA SATHEESH</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/krishna-satheesh.webp" alt="MRS. KRISHNA SATHEESH" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2622452002</td>
+              <td class="center-align">1-46907262524</td>
+              <td>MS .LOGESHWARI M</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/logeshwari-m.webp" alt="MS .LOGESHWARI M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">14</td>
+              <td class="center-align">2649491994</td>
+              <td class="center-align">1-45332080479</td>
+              <td>MR. MAYANK CHAUHAN</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/mayank-chauhan.webp" alt="MR. MAYANK CHAUHAN" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">15</td>
+              <td class="center-align">2626991999</td>
+              <td class="center-align">1-47950425972</td>
+              <td>MR. MUGESH CHANDRAN</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/mugesh-chandran.webp" alt="MR. MUGESH CHANDRAN" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">16</td>
+              <td class="center-align">2655921998</td>
+              <td class="center-align">1-45331770632</td>
+              <td>MRS. PRIYA DHARSHINI RAJAN</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/priya-dharshini-rajan.webp" alt="MRS. PRIYA DHARSHINI RAJAN" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">17</td>
+              <td class="center-align">2622791980</td>
+              <td class="center-align">1-3584843398</td>
+              <td>MRS. REVATHI</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/revathi.webp" alt="MRS. REVATHI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">18</td>
+              <td class="center-align">2660481993</td>
+              <td class="center-align">1-6150161</td>
+              <td>MRS. SAMLIN JENIFER</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/samlin-jenifer.webp" alt="MRS. SAMLIN JENIFER" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">19</td>
+              <td class="center-align">2638172002</td>
+              <td class="center-align">1-46907262394</td>
+              <td>MS. SANGAMITHARA A</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/sangamithara-a.webp" alt="MS. SANGAMITHARA A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">20</td>
+              <td class="center-align">2629401991</td>
+              <td class="center-align">1-46883431162</td>
+              <td>MRS. SARANYA SUBARAMANI</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/saranya-subaramani.webp" alt="MRS. SARANYA SUBARAMANI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">21</td>
+              <td class="center-align">2647951989</td>
+              <td class="center-align">1-46885493329</td>
+              <td>MRS .SARANYA DEVI</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/saranya-devi.webp" alt="MRS .SARANYA DEVI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">22</td>
+              <td class="center-align">2634861994</td>
+              <td class="center-align">1-44749559786</td>
+              <td>MS. SINI PRABHAKAR</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/sini-prabhakar.webp" alt="MS. SINI PRABHAKAR" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">23</td>
+              <td class="center-align">2625091999</td>
+              <td class="center-align">1-45331770583</td>
+              <td>MRS.SUBHASRI SELVARAJ</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/subhasri-selvaraj.webp" alt="MRS.SUBHASRI SELVARAJ" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">24</td>
+              <td class="center-align">2681121993</td>
+              <td class="center-align">1-46885493301</td>
+              <td>MR. VIJAYAKUMAR BALA SUBARAMANI</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/vijayakumar-bala-subaramani.webp" alt="MR. VIJAYAKUMAR BALA SUBARAMANI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">25</td>
+              <td class="center-align">2645412002</td>
+              <td class="center-align">1-46885493857</td>
+              <td>MS. SIVADHARSINI</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/sivadharsini.webp" alt="MS. SIVADHARSINI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">26</td>
+              <td class="center-align">2627761980</td>
+              <td class="center-align">1-43381987293</td>
+              <td>MR. DHINAHARAN</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/dhinaharan.webp" alt="MR. DHINAHARAN" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">27</td>
+              <td class="center-align">2654461982</td>
+              <td class="center-align">1-43803562235</td>
+              <td>MS. GAYATHIRI</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/gayathiri.webp" alt="MS. GAYATHIRI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">28</td>
+              <td class="center-align">2713692000</td>
+              <td class="center-align">1-47949048252</td>
+              <td>MRS. SWETHA</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/swetha.webp" alt="MRS. SWETHA" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">29</td>
+              <td class="center-align">2671821999</td>
+              <td class="center-align">1-43987310565</td>
+              <td>MRS. PRIYA RAJAENDRAN</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aids-faculty-images/priya-rajaendran.webp" alt="MRS. PRIYA RAJAENDRAN" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"Why Artificial Intelligence and Data Science at SIET":`
         <h2>Why Artificial Intelligence and Data Science at SIET</h2>
@@ -832,263 +832,263 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
       `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2631551979</td>
-                <td class="center-align">1-4533208190</td>
-                <td><strong>Dr.G.Arulvadivu</strong></td>
-                <td>Professor & Head</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/arulvadivu-g.webp" alt="Dr.G.Arulvadivu" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2635961983</td>
-                <td class="center-align">1-3358044480</td>
-                <td><strong>Dr.Anshuman Sinha</strong></td>
-                <td>Associate Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/anshuman-sinha.webp" alt="Dr.Anshuman Sinha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2626041984</td>
-                <td class="center-align">1-723065195</td>
-                <td><strong>Mrs.D.Ansline Lidiya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/ansline-lidiya-d.webp" alt="Mrs.D.Ansline Lidiya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631987</td>
-                <td class="center-align">1-3654896425</td>
-                <td><strong>Mr.G.Arun Prasanth</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/arun-prasanth-g.webp" alt="Mr.G.Arun Prasanth" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941995</td>
-                <td class="center-align">1-1406772325</td>
-                <td><strong>Mrs.T.A.Benazir</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/benazir-t-a.webp" alt="Mrs.T.A.Benazir" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2677491993</td>
-                <td class="center-align">1-3698712530</td>
-                <td><strong>Mrs.N.Gayathri</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/gayathri-n.webp" alt="Mrs.N.Gayathri" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2628821999</td>
-                <td class="center-align">1-43381987090</td>
-                <td><strong>Mrs.S.Hemalatha</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/hemalatha-s.webp" alt="Mrs.S.Hemalatha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2627292002</td>
-                <td class="center-align">1-11622715950</td>
-                <td><strong>Mr.Karthikeyan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/karthikeyan.webp" alt="Mr.Karthikeyan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2665862001</td>
-                <td class="center-align">1-43381753540</td>
-                <td><strong>Mrs.M.Keerthana</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/keerthana-m.webp" alt="Mrs.M.Keerthana" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2616991997</td>
-                <td class="center-align">1-44049412950</td>
-                <td><strong>Mrs.R.Kirthiga</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/kirthiga-r.webp" alt="Mrs.R.Kirthiga" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2624681996</td>
-                <td class="center-align">1-44749288885</td>
-                <td><strong>Mr.K.S.P.Madhan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/madhan-ksp.webp" alt="Mr.K.S.P.Madhan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2633561996</td>
-                <td class="center-align">1-43381753915</td>
-                <td><strong>Ms.Narmatha</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/narmatha.webp" alt="Ms.Narmatha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td class="center-align">2694991998</td>
-                <td class="center-align">1-44749287935</td>
-                <td><strong>Mrs.C.Niranchana</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/niranchana-c.webp" alt="Mrs.C.Niranchana" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">14</td>
-                <td class="center-align">2632322005</td>
-                <td class="center-align">1-44749289135</td>
-                <td><strong>Ms.S.Nivedha</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/nivedha-s.webp" alt="Ms.S.Nivedha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">15</td>
-                <td class="center-align">2614141990</td>
-                <td class="center-align">1-44123595230</td>
-                <td><strong>Ms.N.Pavethra</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/pavethra-n.webp" alt="Ms.N.Pavethra" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">16</td>
-                <td class="center-align">2619301979</td>
-                <td class="center-align">1-45332080565</td>
-                <td><strong>Mrs.M.Perachiselvi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/perachiselvi-m.webp" alt="Mrs.M.Perachiselvi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">17</td>
-                <td class="center-align">2624761995</td>
-                <td class="center-align">1-4795532285</td>
-                <td><strong>Mrs.M.Priya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/priya-m.webp" alt="Mrs.M.Priya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">18</td>
-                <td class="center-align">2696692001</td>
-                <td class="center-align">1-44748929625</td>
-                <td><strong>Ms.K.Priyanka</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/priyanka-k.webp" alt="Ms.K.Priyanka" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">19</td>
-                <td class="center-align">2662342005</td>
-                <td class="center-align">1-44073171820</td>
-                <td><strong>Mrs.R.Pushpa Kumari</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/pushpa-kumari-r.webp" alt="Mrs.R.Pushpa Kumari" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">20</td>
-                <td class="center-align">2672221995</td>
-                <td class="center-align">1-46907261570</td>
-                <td><strong>Mrs.R.Ramitha Devi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/ramitha-devi-r.webp" alt="Mrs.R.Ramitha Devi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">21</td>
-                <td class="center-align">2620762008</td>
-                <td class="center-align">1-46905827870</td>
-                <td><strong>Mrs.T.Ranjitham</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/ranjitham-t.webp" alt="Mrs.T.Ranjitham" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">22</td>
-                <td class="center-align">2659611995</td>
-                <td class="center-align">1-44816211565</td>
-                <td><strong>Mr.T.Vijay</strong></td>
-                <td>Assistant Professor</td>
-                <td>Artificial Intelligence and Machine Learning</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/aiml-faculty-images/vijay-t.webp" alt="Mr.T.Vijay" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2619221985</td>
+              <td class="center-align">1-452759335</td>
+              <td>Mrs. HEMALATHA S</td>
+              <td>Associate Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/hemalatha-s.webp" alt="Mrs. HEMALATHA S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2611481994</td>
+              <td class="center-align">1-3559678745</td>
+              <td>Ms. ARULVADIVU G</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/arulvadivu-g.webp" alt="Ms. ARULVADIVU G" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2654631992</td>
+              <td class="center-align">1-2934691615</td>
+              <td>Dr. NIVEDHA S</td>
+              <td>Associate Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/nivedha-s.webp" alt="Dr. NIVEDHA S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2625631983</td>
+              <td class="center-align">1-44018494771</td>
+              <td>Mrs. PUSHPA KUMARI R</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/pushpa-kumari-r.webp" alt="Mrs. PUSHPA KUMARI R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2680951991</td>
+              <td class="center-align">1-7424286282</td>
+              <td>Mrs. GAYATHRI N</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/gayathri-n.webp" alt="Mrs. GAYATHRI N" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2616961988</td>
+              <td class="center-align">1-451212211122</td>
+              <td>Mrs. BENAZIR T A</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/benazir-t-a.webp" alt="Mrs. BENAZIR T A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2625771991</td>
+              <td class="center-align">1-451212312313</td>
+              <td>Mrs. NIRANCHANA C</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/niranchana-c.webp" alt="Mrs. NIRANCHANA C" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2687051992</td>
+              <td class="center-align">1-45239719052</td>
+              <td>Mrs. RAMITHA DEVI R</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/ramitha-devi-r.webp" alt="Mrs. RAMITHA DEVI R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2683131995</td>
+              <td class="center-align">1-44725966184</td>
+              <td>Mr. MADHAN KSP</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/madhan-ksp.webp" alt="Mr. MADHAN KSP" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2679341999</td>
+              <td class="center-align">1-43907014034</td>
+              <td>Mrs. KIRTHIGA R</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/kirthiga-r.webp" alt="Mrs. KIRTHIGA R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2665391988</td>
+              <td class="center-align">1-46907262329</td>
+              <td>Mr. ARUN PRASANTH G</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/arun-prasanth-g.webp" alt="Mr. ARUN PRASANTH G" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2675482001</td>
+              <td class="center-align">1-47948812000</td>
+              <td>Mrs. ANSLINE LIDIYA D</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/ansline-lidiya-d.webp" alt="Mrs. ANSLINE LIDIYA D" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2618361991</td>
+              <td class="center-align">1-47948817849</td>
+              <td>Mrs. PRIYA M</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/priya-m.webp" alt="Mrs. PRIYA M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">14</td>
+              <td class="center-align">2629801987</td>
+              <td class="center-align">1-47948817842</td>
+              <td>Mrs.PAVETHRA N</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/pavethra-n.webp" alt="Mrs.PAVETHRA N" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">15</td>
+              <td class="center-align">2617031992</td>
+              <td class="center-align">1-3568328414</td>
+              <td>Mrs. RANJITHAM T</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/ranjitham-t.webp" alt="Mrs. RANJITHAM T" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">16</td>
+              <td class="center-align">2717332000</td>
+              <td class="center-align">1-47920427002</td>
+              <td>Ms.NARMATHA</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/narmatha.webp" alt="Ms.NARMATHA" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">17</td>
+              <td class="center-align">2713571999</td>
+              <td class="center-align">1-47920427010</td>
+              <td>MR. ANSHUMAN SINHA</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/anshuman-sinha.webp" alt="MR. ANSHUMAN SINHA" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">18</td>
+              <td class="center-align">2724302001</td>
+              <td class="center-align">1-47948848540</td>
+              <td>MR.KARTHIKEYAN</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/karthikeyan.webp" alt="MR.KARTHIKEYAN" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">19</td>
+              <td class="center-align">2725832001</td>
+              <td class="center-align">1-47948776647</td>
+              <td>MR.VIJAY T</td>
+              <td>Assistant Professor</td>
+              <td>ARTIFICIAL INTELLIENCE AND MACHINE LEARNING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/vijay-t.webp" alt="MR.VIJAY T" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">20</td>
+              <td class="center-align">2634732001</td>
+              <td class="center-align">1-46907262346</td>
+              <td>Ms. PERACHISELVI M</td>
+              <td>Assistant Professor</td>
+              <td>GENERAL ENGINEERING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/perachiselvi-m.webp" alt="Ms. PERACHISELVI M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">21</td>
+              <td class="center-align">2679772003</td>
+              <td class="center-align">1-46907262364</td>
+              <td>Ms. KEERTHANA M</td>
+              <td>Assistant Professor</td>
+              <td>GENERAL ENGINEERING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/keerthana-m.webp" alt="Ms. KEERTHANA M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">22</td>
+              <td class="center-align">2612562001</td>
+              <td class="center-align">1-47950453922</td>
+              <td>Ms. PRIYANKA K</td>
+              <td>Assistant Professor</td>
+              <td>GENERAL ENGINEERING</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/aiml-faculty-images/priyanka-k.webp" alt="Ms. PRIYANKA K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"PAC Members":`
         <h2>PAC Members</h2>
@@ -1317,142 +1317,142 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
       `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2631551977</td>
-                <td class="center-align">1-4533208170</td>
-                <td><strong>Dr.Lekshmi V Nair</strong></td>
-                <td>Professor & Head</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/lekshmi-v-nair.webp" alt="Dr.Lekshmi V Nair" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2635961986</td>
-                <td class="center-align">1-3358044460</td>
-                <td><strong>Ms.A.M.Vishali</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/am-vishali.webp" alt="Ms.A.M.Vishali" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2626041987</td>
-                <td class="center-align">1-723065175</td>
-                <td><strong>Mr.Balaji</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/balaji.webp" alt="Mr.Balaji" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631993</td>
-                <td class="center-align">1-3654896405</td>
-                <td><strong>Ms.Divya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/divya.webp" alt="Ms.Divya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941994</td>
-                <td class="center-align">1-1406772305</td>
-                <td><strong>Mr.Jasonraj</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/jasonraj.webp" alt="Mr.Jasonraj" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2677491991</td>
-                <td class="center-align">1-3698712510</td>
-                <td><strong>Mr.Manoj Prabu</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/manoj-prabu.webp" alt="Mr.Manoj Prabu" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2628821997</td>
-                <td class="center-align">1-43381987070</td>
-                <td><strong>Mrs.Nirmalakumari</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/nirmalakumari.webp" alt="Mrs.Nirmalakumari" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2627292000</td>
-                <td class="center-align">1-11622715930</td>
-                <td><strong>Ms.Pavithra</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/pavithra.webp" alt="Ms.Pavithra" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2665861999</td>
-                <td class="center-align">1-43381753520</td>
-                <td><strong>Ms.Priyavarthini</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/priyavarthini.webp" alt="Ms.Priyavarthini" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2616991995</td>
-                <td class="center-align">1-44049412930</td>
-                <td><strong>Mrs.Rajalaxmi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/rajalaxmi.webp" alt="Mrs.Rajalaxmi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2624681994</td>
-                <td class="center-align">1-44749288865</td>
-                <td><strong>Ms.Sowkaarthiga</strong></td>
-                <td>Assistant Professor</td>
-                <td>Biomedical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/bme-faculty-images/sowkaarthiga.webp" alt="Ms.Sowkaarthiga" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2692571982</td>
+              <td class="center-align">1-4150929612</td>
+              <td>Dr.S.Rajalaxmi</td>
+              <td>Professor &amp; HOD</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/rajalaxmi.webp" alt="Dr.S.Rajalaxmi" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2722201983</td>
+              <td class="center-align">1-696124623</td>
+              <td>Dr.K.Nirmalakumari</td>
+              <td>Professor</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/nirmalakumari.webp" alt="Dr.K.Nirmalakumari" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2617671986</td>
+              <td class="center-align">1-2187353355</td>
+              <td>Dr.M.Manoj Prabu</td>
+              <td>Associate Professor</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/manoj-prabu.webp" alt="Dr.M.Manoj Prabu" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2693501992</td>
+              <td class="center-align">1-11330252707</td>
+              <td>Ms.S.Pavithra</td>
+              <td>Assistant Professor</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/pavithra.webp" alt="Ms.S.Pavithra" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2639471988</td>
+              <td class="center-align">1-9520465032</td>
+              <td>Mrs.A.Divya</td>
+              <td>Assistant Professor</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/divya.webp" alt="Mrs.A.Divya" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2672941990</td>
+              <td class="center-align">1-47940813097</td>
+              <td>Mrs.A.Sowkaarthiga</td>
+              <td>Assistant Professor</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/sowkaarthiga.webp" alt="Mrs.A.Sowkaarthiga" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2631211999</td>
+              <td class="center-align">1-44828376474</td>
+              <td>Mr.J.Jasonraj</td>
+              <td>Assistant Professor</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/jasonraj.webp" alt="Mr.J.Jasonraj" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2639332002</td>
+              <td class="center-align">1-45328198639</td>
+              <td>Ms.S.Priyavarthini</td>
+              <td>Assistant Professor</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/priyavarthini.webp" alt="Ms.S.Priyavarthini" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2699111993</td>
+              <td class="center-align">1-7498397391</td>
+              <td>Mrs.Lekshmi V Nair</td>
+              <td>Assistant Professor</td>
+              <td>UG - Biomedical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/lekshmi-v-nair.webp" alt="Mrs.Lekshmi V Nair" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2677261983</td>
+              <td class="center-align">1-46952383323</td>
+              <td>Mr.M.Balaji</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/balaji.webp" alt="Mr.M.Balaji" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2677381990</td>
+              <td class="center-align">1-46951434955</td>
+              <td>Mrs. A.M.Vishali</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/bme-faculty-images/am-vishali.webp" alt="Mrs. A.M.Vishali" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"PAC Members":`
         <h2 style="text-align: center; color: #167a39;"><u>PROGRAM ADVISORY COMMITTEE (PAC)</u></h2>
@@ -1929,153 +1929,153 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
       `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2662111987</td>
-                <td class="center-align">1-3540958174</td>
-                <td><strong>Dr.Bindhu Jayaprakash</strong></td>
-                <td>Associate Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/bindhu-jayaprakash.webp" alt="Dr.Bindhu Jayaprakash" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2661141998</td>
-                <td class="center-align">1-46790691233</td>
-                <td><strong>Dr.Hari Lakshmi S</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/hari-lakshmi-s.webp" alt="Dr.Hari Lakshmi S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2617261990</td>
-                <td class="center-align">1-43369141004</td>
-                <td><strong>Dr.Arthe Rajarajan</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/arthe-rajarajan.webp" alt="Dr.Arthe Rajarajan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2746421982</td>
-                <td class="center-align">1-47934735002</td>
-                <td><strong>Dr.Chandrasekar P</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/chandrasekar-p.webp" alt="Dr.Chandrasekar P" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2630041993</td>
-                <td class="center-align">1-43369141046</td>
-                <td><strong>Mrs.Vinitha S</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/vinitha-s.webp" alt="Mrs.Vinitha S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2694161998</td>
-                <td class="center-align">1-11330081282</td>
-                <td><strong>Ms.Geethanjali K</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/geethanjali-k.webp" alt="Ms.Geethanjali K" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2642691986</td>
-                <td class="center-align">1-43369141096</td>
-                <td><strong>Ms.Divya Nair</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/divya-nair.webp" alt="Ms.Divya Nair" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2658751999</td>
-                <td class="center-align">1-43369141141</td>
-                <td><strong>Ms.Akshaya Arulkumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/akshaya-arulkumar.webp" alt="Ms.Akshaya Arulkumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2668082001</td>
-                <td class="center-align">1-44639133301</td>
-                <td><strong>Mrs.Yuvarani S</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/yuvarani-s.webp" alt="Mrs.Yuvarani S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2773972002</td>
-                <td class="center-align">1-47948817528</td>
-                <td><strong>Ms.Amuthavalli Nayaki</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/amuthavalli-nayaki.webp" alt="Ms.Amuthavalli Nayaki" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2721871996</td>
-                <td class="center-align">1-47948848557</td>
-                <td><strong>Dr.Preethi Saravanan</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Biotechnology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/preethi-saravanan.webp" alt="Dr.Preethi Saravanan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2614121998</td>
-                <td class="center-align">1-47948817754</td>
-                <td><strong>Dr.Ramya S</strong></td>
-                <td>Assistant Professor</td>
-                <td>General Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/biotech-faculty-images/ramya-s.webp" alt="Dr.Ramya S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2662111987</td>
+              <td class="center-align">1-3540958174</td>
+              <td>Dr Bindhu Jayaprakash</td>
+              <td>Associate Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/bindhu-jayaprakash.webp" alt="Dr Bindhu Jayaprakash" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2661141998</td>
+              <td class="center-align">1-46790691233</td>
+              <td>Dr Hari Lakshmi S</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/hari-lakshmi-s.webp" alt="Dr Hari Lakshmi S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2617261990</td>
+              <td class="center-align">1-43369141004</td>
+              <td>Dr Arthe Rajarajan</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/arthe-rajarajan.webp" alt="Dr Arthe Rajarajan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2746421982</td>
+              <td class="center-align">1-47934735002</td>
+              <td>Dr Chandrasekar P</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/chandrasekar-p.webp" alt="Dr Chandrasekar P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2630041993</td>
+              <td class="center-align">1-43369141046</td>
+              <td>Mrs Vinitha S</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/vinitha-s.webp" alt="Mrs Vinitha S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2694161998</td>
+              <td class="center-align">1-11330081282</td>
+              <td>Ms Geethanjali K</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/geethanjali-k.webp" alt="Ms Geethanjali K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2642691986</td>
+              <td class="center-align">1-43369141096</td>
+              <td>Ms Divya Nair</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/divya-nair.webp" alt="Ms Divya Nair" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2658751999</td>
+              <td class="center-align">1-43369141141</td>
+              <td>Ms Akshaya Arulkumar</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/akshaya-arulkumar.webp" alt="Ms Akshaya Arulkumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2668082001</td>
+              <td class="center-align">1-44639133301</td>
+              <td>Mrs Yuvarani S</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/yuvarani-s.webp" alt="Mrs Yuvarani S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2773972002</td>
+              <td class="center-align">1-47948817528</td>
+              <td>Ms Amuthavalli Nayaki</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/amuthavalli-nayaki.webp" alt="Ms Amuthavalli Nayaki" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2721871996</td>
+              <td class="center-align">1-47948848557</td>
+              <td>Dr Preethi saravanan</td>
+              <td>Assistant Professor</td>
+              <td>UG-Biotechnology</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/preethi-saravanan.webp" alt="Dr Preethi saravanan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2614121998</td>
+              <td class="center-align">1-47948817754</td>
+              <td>Dr Ramya S</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/biotech-faculty-images/ramya-s.webp" alt="Dr Ramya S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"PAC Members":`
         <h2 style="text-align: center; color: #167a39;"><u>PAC MEMBERS</u></h2>
@@ -2544,549 +2544,549 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
     `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2682771971</td>
-                <td class="center-align">1-452910121</td>
-                <td><strong>Dr.K.E.Kannammal</strong></td>
-                <td>Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/k-e-kannammal.webp" alt="Dr.K.E.Kannammal" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2626041979</td>
-                <td class="center-align">1-723065113</td>
-                <td><strong>Dr.S.Prakash</strong></td>
-                <td>Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-prakash.webp" alt="Dr.S.Prakash" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2622971978</td>
-                <td class="center-align">1-3175720234</td>
-                <td><strong>Dr N.M.Saravanakumar</strong></td>
-                <td>Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/n-m-saravanakumar.webp" alt="Dr N.M.Saravanakumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631991</td>
-                <td class="center-align">1-3654896347</td>
-                <td><strong>Mr.R.Karthiban</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/r-karthiban.webp" alt="Mr.R.Karthiban" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941989</td>
-                <td class="center-align">1-1406772246</td>
-                <td><strong>Mrs.A.Mohoana Priya</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/a-mohoana-priya.webp" alt="Mrs.A.Mohoana Priya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2677491984</td>
-                <td class="center-align">1-3698712461</td>
-                <td><strong>Mr.E.Subramanian</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/e-subramanian.webp" alt="Mr.E.Subramanian" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2628821994</td>
-                <td class="center-align">1-43381987018</td>
-                <td><strong>Mrs.S.Vinithasri</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-vinithasri.webp" alt="Mrs.S.Vinithasri" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2627291998</td>
-                <td class="center-align">1-11622715882</td>
-                <td><strong>Ms.P.Sasikala</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/p-sasikala.webp" alt="Ms.P.Sasikala" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2665861999</td>
-                <td class="center-align">1-43381753471</td>
-                <td><strong>Ms.T.Divya</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/t-divya.webp" alt="Ms.T.Divya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2616991991</td>
-                <td class="center-align">1-44049412881</td>
-                <td><strong>Mrs.M.Sabeetha</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/m-sabeetha.webp" alt="Mrs.M.Sabeetha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2624681992</td>
-                <td class="center-align">1-44749288815</td>
-                <td><strong>Mrs.R.Jenifer</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/r-jenifer.webp" alt="Mrs.R.Jenifer" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2633561990</td>
-                <td class="center-align">1-43381753858</td>
-                <td><strong>Mr.R.Nandhakumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/r-nandhakumar.webp" alt="Mr.R.Nandhakumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td class="center-align">2694991992</td>
-                <td class="center-align">1-44749287878</td>
-                <td><strong>Mrs.A.Saranya</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/a-saranya.webp" alt="Mrs.A.Saranya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">14</td>
-                <td class="center-align">2632321999</td>
-                <td class="center-align">1-44749289088</td>
-                <td><strong>Ms.M.Haritha</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/m-haritha.webp" alt="Ms.M.Haritha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">15</td>
-                <td class="center-align">2614141981</td>
-                <td class="center-align">1-44123595185</td>
-                <td><strong>Mrs.J.Kanya Devi</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/j-kanya-devi.webp" alt="Mrs.J.Kanya Devi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">16</td>
-                <td class="center-align">2619301969</td>
-                <td class="center-align">1-45332080516</td>
-                <td><strong>Mrs.S.V.Hemalatha</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-v-hemalatha.webp" alt="Mrs.S.V.Hemalatha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">17</td>
-                <td class="center-align">2624761989</td>
-                <td class="center-align">1-4795532246</td>
-                <td><strong>Mr.A.Vinod kanna</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/a-vinod-kanna.webp" alt="Mr.A.Vinod kanna" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">18</td>
-                <td class="center-align">2696691995</td>
-                <td class="center-align">1-44748929594</td>
-                <td><strong>Mrs.R.Gayathri</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/r-gayathri.webp" alt="Mrs.R.Gayathri" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">19</td>
-                <td class="center-align">2662341999</td>
-                <td class="center-align">1-44073171788</td>
-                <td><strong>Ms.S.Evangeline Aishwarya</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-evangeline-aishwarya.webp" alt="Ms.S.Evangeline Aishwarya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">20</td>
-                <td class="center-align">2672221989</td>
-                <td class="center-align">1-46907261538</td>
-                <td><strong>Mrs.M.Karthika</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/m-karthika.webp" alt="Mrs.M.Karthika" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">21</td>
-                <td class="center-align">2620762002</td>
-                <td class="center-align">1-46905827840</td>
-                <td><strong>Ms.V.Gayathri</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/v-gayathri.webp" alt="Ms.V.Gayathri" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">22</td>
-                <td class="center-align">2659611989</td>
-                <td class="center-align">1-44816211534</td>
-                <td><strong>Mrs.P.Brindha</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/p-brindha.webp" alt="Mrs.P.Brindha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">23</td>
-                <td class="center-align">2622411995</td>
-                <td class="center-align">1-4647070169</td>
-                <td><strong>Mrs.K.B.Sangavi</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/k-b-sangavi.webp" alt="Mrs.K.B.Sangavi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">24</td>
-                <td class="center-align">2655071989</td>
-                <td class="center-align">1-47948889372</td>
-                <td><strong>Mrs.P.Keerthana</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/p-keerthana.webp" alt="Mrs.P.Keerthana" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">25</td>
-                <td class="center-align">2677481989</td>
-                <td class="center-align">1-12145504742</td>
-                <td><strong>Dr.N.Yuvaraj</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/n-yuvaraj.webp" alt="Dr.N.Yuvaraj" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">26</td>
-                <td class="center-align">2654391991</td>
-                <td class="center-align">1-2299912255</td>
-                <td><strong>Mrs.M.Soundarya Devi</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/m-soundarya-devi.webp" alt="Mrs.M.Soundarya Devi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">27</td>
-                <td class="center-align">2660931998</td>
-                <td class="center-align">1-44072931041</td>
-                <td><strong>Mrs.Sri Sakthi Hamrish</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/sri-sakthi-hamrish.webp" alt="Mrs.Sri Sakthi Hamrish" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">28</td>
-                <td class="center-align">2646841993</td>
-                <td class="center-align">1-9316597212</td>
-                <td><strong>Mrs.S.Abinaya</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-abinaya.webp" alt="Mrs.S.Abinaya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">29</td>
-                <td class="center-align">2654562001</td>
-                <td class="center-align">1-45332080547</td>
-                <td><strong>Mr.B.Sanjay Krishna</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/b-sanjay-krishna.webp" alt="Mr.B.Sanjay Krishna" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">30</td>
-                <td class="center-align">2652261991</td>
-                <td class="center-align">1-43417997639</td>
-                <td><strong>Mrs.P.Deepthi Nair</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/p-deepthi-nair.webp" alt="Mrs.P.Deepthi Nair" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">31</td>
-                <td class="center-align">2614441994</td>
-                <td class="center-align">1-43386747891</td>
-                <td><strong>Mrs.S.Nandhini</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-nandhini.webp" alt="Mrs.S.Nandhini" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">32</td>
-                <td class="center-align">2663791992</td>
-                <td class="center-align">1-44749288483</td>
-                <td><strong>Mrs.S.Valarmathi</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-valarmathi.webp" alt="Mrs.S.Valarmathi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">33</td>
-                <td class="center-align">2697991973</td>
-                <td class="center-align">1-43389549712</td>
-                <td><strong>Mrs.R.Nandhini</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/r-nandhini.webp" alt="Mrs.R.Nandhini" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">34</td>
-                <td class="center-align">2649931990</td>
-                <td class="center-align">1-43368439084</td>
-                <td><strong>Mrs.M.Manimegala</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/m-manimegala.webp" alt="Mrs.M.Manimegala" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">35</td>
-                <td class="center-align">2644001990</td>
-                <td class="center-align">1-47950596094</td>
-                <td><strong>Mrs.S.Subhasri</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-subhasri.webp" alt="Mrs.S.Subhasri" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">36</td>
-                <td class="center-align">2617131991</td>
-                <td class="center-align">1-47950596102</td>
-                <td><strong>Mrs.D.Brindha</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/d-brindha.webp" alt="Mrs.D.Brindha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">37</td>
-                <td class="center-align">2752201992</td>
-                <td class="center-align">1-44816249884</td>
-                <td><strong>Mr.UnniKuttan K S</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/unnikuttan-k-s.webp" alt="Mr.UnniKuttan K S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">38</td>
-                <td class="center-align">2771372001</td>
-                <td class="center-align">1-47948879938</td>
-                <td><strong>Mr.Subham Kumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/subham-kumar.webp" alt="Mr.Subham Kumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">39</td>
-                <td class="center-align">2630071990</td>
-                <td class="center-align">1-7515105037</td>
-                <td><strong>Mrs.G.Hemaprabha</strong></td>
-                <td>Assistant Professor</td>
-                <td>General Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/g-hemaprabha.webp" alt="Mrs.G.Hemaprabha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">40</td>
-                <td class="center-align">2687311992</td>
-                <td class="center-align">1-44743789610</td>
-                <td><strong>Mrs.P.Sharmila</strong></td>
-                <td>Assistant Professor</td>
-                <td>General Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/p-sharmila.webp" alt="Mrs.P.Sharmila" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">41</td>
-                <td class="center-align">2628872002</td>
-                <td class="center-align">1-47948776640</td>
-                <td><strong>Ms.S.Shanmathi</strong></td>
-                <td>Assistant Professor</td>
-                <td>General Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-shanmathi.webp" alt="Ms.S.Shanmathi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">42</td>
-                <td class="center-align">2720492003</td>
-                <td class="center-align">1-47948880509</td>
-                <td><strong>Ms.S.Abishree</strong></td>
-                <td>Assistant Professor</td>
-                <td>General Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/s-abishree.webp" alt="Ms.S.Abishree" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">43</td>
-                <td class="center-align">2682911990</td>
-                <td class="center-align">1-46907261722</td>
-                <td><strong>Mr.C.Rajesh Kumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/c-rajesh-kumar.webp" alt="Mr.C.Rajesh Kumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">44</td>
-                <td class="center-align">2629471994</td>
-                <td class="center-align">1-47948880512</td>
-                <td><strong>Mrs.Kousalya A</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/kousalya-a.webp" alt="Mrs.Kousalya A" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">45</td>
-                <td class="center-align">2639181992</td>
-                <td class="center-align">1-47948880518</td>
-                <td><strong>Mr.T.Jayasarangan</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/t-jayasarangan.webp" alt="Mr.T.Jayasarangan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">46</td>
-                <td class="center-align">2635961974</td>
-                <td class="center-align">1-3358044396</td>
-                <td><strong>Dr.Y.Baby Kalpana</strong></td>
-                <td>Professor</td>
-                <td>PG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/y-baby-kalpana.webp" alt="Dr.Y.Baby Kalpana" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">47</td>
-                <td class="center-align">2630511975</td>
-                <td class="center-align">1-7521833420</td>
-                <td><strong>Mr.K.Satheesh Kumar</strong></td>
-                <td>Associate Professor</td>
-                <td>PG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/k-satheesh-kumar.webp" alt="Mr.K.Satheesh Kumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">48</td>
-                <td class="center-align">2680561997</td>
-                <td class="center-align">1-10608216484</td>
-                <td><strong>Mrs.M.Mohana Priya</strong></td>
-                <td>Assistant Professor</td>
-                <td>PG-Computer Science and Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cse-faculty-images/m-mohana-priya.webp" alt="Mrs.M.Mohana Priya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2682771971</td>
+              <td class="center-align">1-452910121</td>
+              <td>Dr.K.E.Kannammal</td>
+              <td>Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/k-e-kannammal.webp" alt="Dr.K.E.Kannammal" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2626041979</td>
+              <td class="center-align">1-723065113</td>
+              <td>Dr.S.Prakash</td>
+              <td>Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-prakash.webp" alt="Dr.S.Prakash" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2622971978</td>
+              <td class="center-align">1-3175720234</td>
+              <td>Dr N.M.Saravanakumar</td>
+              <td>Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/n-m-saravanakumar.webp" alt="Dr N.M.Saravanakumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2628631991</td>
+              <td class="center-align">1-3654896347</td>
+              <td>Mr.R.Karthiban</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/r-karthiban.webp" alt="Mr.R.Karthiban" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2655941989</td>
+              <td class="center-align">1-1406772246</td>
+              <td>Mrs.A.Mohoana Priya</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/a-mohoana-priya.webp" alt="Mrs.A.Mohoana Priya" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2677491984</td>
+              <td class="center-align">1-3698712461</td>
+              <td>Mr.E.Subramanian</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/e-subramanian.webp" alt="Mr.E.Subramanian" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2628821994</td>
+              <td class="center-align">1-43381987018</td>
+              <td>Mrs.S.Vinithasri</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-vinithasri.webp" alt="Mrs.S.Vinithasri" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2627291998</td>
+              <td class="center-align">1-11622715882</td>
+              <td>Ms.P.Sasikala</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/p-sasikala.webp" alt="Ms.P.Sasikala" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2665861999</td>
+              <td class="center-align">1-43381753471</td>
+              <td>Ms.T.Divya</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/t-divya.webp" alt="Ms.T.Divya" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2616991991</td>
+              <td class="center-align">1-44049412881</td>
+              <td>Mrs.M.Sabeetha</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/m-sabeetha.webp" alt="Mrs.M.Sabeetha" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2624681992</td>
+              <td class="center-align">1-44749288815</td>
+              <td>Mrs.R.Jenifer</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/r-jenifer.webp" alt="Mrs.R.Jenifer" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2633561990</td>
+              <td class="center-align">1-43381753858</td>
+              <td>Mr.R.Nandhakumar</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/r-nandhakumar.webp" alt="Mr.R.Nandhakumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2694991992</td>
+              <td class="center-align">1-44749287878</td>
+              <td>Mrs.A.Saranya</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/a-saranya.webp" alt="Mrs.A.Saranya" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">14</td>
+              <td class="center-align">2632321999</td>
+              <td class="center-align">1-44749289088</td>
+              <td>Ms.M.Haritha</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/m-haritha.webp" alt="Ms.M.Haritha" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">15</td>
+              <td class="center-align">2614141981</td>
+              <td class="center-align">1-44123595185</td>
+              <td>Mrs.J.Kanya Devi</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/j-kanya-devi.webp" alt="Mrs.J.Kanya Devi" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">16</td>
+              <td class="center-align">2619301969</td>
+              <td class="center-align">1-45332080516</td>
+              <td>Mrs.S.V.Hemalatha</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-v-hemalatha.webp" alt="Mrs.S.V.Hemalatha" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">17</td>
+              <td class="center-align">2624761989</td>
+              <td class="center-align">1-4795532246</td>
+              <td>Mr.A.Vinod kanna</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/a-vinod-kanna.webp" alt="Mr.A.Vinod kanna" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">18</td>
+              <td class="center-align">2696691995</td>
+              <td class="center-align">1-44748929594</td>
+              <td>Mrs.R.Gayathri</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/r-gayathri.webp" alt="Mrs.R.Gayathri" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">19</td>
+              <td class="center-align">2662341999</td>
+              <td class="center-align">1-44073171788</td>
+              <td>Ms.S.Evangeline Aishwarya</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-evangeline-aishwarya.webp" alt="Ms.S.Evangeline Aishwarya" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">20</td>
+              <td class="center-align">2672221989</td>
+              <td class="center-align">1-46907261538</td>
+              <td>Mrs.M.Karthika</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/m-karthika.webp" alt="Mrs.M.Karthika" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">21</td>
+              <td class="center-align">2620762002</td>
+              <td class="center-align">1-46905827840</td>
+              <td>Ms.V.Gayathri</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/v-gayathri.webp" alt="Ms.V.Gayathri" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">22</td>
+              <td class="center-align">2659611989</td>
+              <td class="center-align">1-44816211534</td>
+              <td>Mrs.P.Brindha</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/p-brindha.webp" alt="Mrs.P.Brindha" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">23</td>
+              <td class="center-align">2622411995</td>
+              <td class="center-align">1-4647070169</td>
+              <td>Mrs.K.B.Sangavi</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/k-b-sangavi.webp" alt="Mrs.K.B.Sangavi" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">24</td>
+              <td class="center-align">2655071989</td>
+              <td class="center-align">1-47948889372</td>
+              <td>Mrs.P.Keerthana</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/p-keerthana.webp" alt="Mrs.P.Keerthana" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">25</td>
+              <td class="center-align">2677481989</td>
+              <td class="center-align">1-12145504742</td>
+              <td>Dr.N.Yuvaraj</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/n-yuvaraj.webp" alt="Dr.N.Yuvaraj" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">26</td>
+              <td class="center-align">2654391991</td>
+              <td class="center-align">1-2299912255</td>
+              <td>Mrs.M.Soundarya Devi</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/m-soundarya-devi.webp" alt="Mrs.M.Soundarya Devi" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">27</td>
+              <td class="center-align">2660931998</td>
+              <td class="center-align">1-44072931041</td>
+              <td>Mrs.Sri Sakthi Hamrish</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/sri-sakthi-hamrish.webp" alt="Mrs.Sri Sakthi Hamrish" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">28</td>
+              <td class="center-align">2646841993</td>
+              <td class="center-align">1-9316597212</td>
+              <td>Mrs.S.Abinaya</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-abinaya.webp" alt="Mrs.S.Abinaya" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">29</td>
+              <td class="center-align">2654562001</td>
+              <td class="center-align">1-45332080547</td>
+              <td>Mr.B.Sanjay Krishna</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/b-sanjay-krishna.webp" alt="Mr.B.Sanjay Krishna" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">30</td>
+              <td class="center-align">2652261991</td>
+              <td class="center-align">1-43417997639</td>
+              <td>Mrs.P.Deepthi Nair</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/p-deepthi-nair.webp" alt="Mrs.P.Deepthi Nair" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">31</td>
+              <td class="center-align">2614441994</td>
+              <td class="center-align">1-43386747891</td>
+              <td>Mrs.S.Nandhini</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-nandhini.webp" alt="Mrs.S.Nandhini" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">32</td>
+              <td class="center-align">2663791992</td>
+              <td class="center-align">1-44749288483</td>
+              <td>Mrs.S.Valarmathi</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-valarmathi.webp" alt="Mrs.S.Valarmathi" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">33</td>
+              <td class="center-align">2697991973</td>
+              <td class="center-align">1-43389549712</td>
+              <td>Mrs.R.Nandhini</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/r-nandhini.webp" alt="Mrs.R.Nandhini" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">34</td>
+              <td class="center-align">2649931990</td>
+              <td class="center-align">1-43368439084</td>
+              <td>Mrs.M.Manimegala</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/m-manimegala.webp" alt="Mrs.M.Manimegala" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">35</td>
+              <td class="center-align">2644001990</td>
+              <td class="center-align">1-47950596094</td>
+              <td>Mrs.S.Subhasri</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-subhasri.webp" alt="Mrs.S.Subhasri" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">36</td>
+              <td class="center-align">2617131991</td>
+              <td class="center-align">1-47950596102</td>
+              <td>Mrs.D.Brindha</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/d-brindha.webp" alt="Mrs.D.Brindha" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">37</td>
+              <td class="center-align">2752201992</td>
+              <td class="center-align">1-44816249884</td>
+              <td>Mr.UnniKuttan K S</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/unnikuttan-k-s.webp" alt="Mr.UnniKuttan K S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">38</td>
+              <td class="center-align">2771372001</td>
+              <td class="center-align">1-47948879938</td>
+              <td>Mr.Subham Kumar</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/subham-kumar.webp" alt="Mr.Subham Kumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">39</td>
+              <td class="center-align">2630071990</td>
+              <td class="center-align">1-7515105037</td>
+              <td>Mrs.G.Hemaprabha</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/g-hemaprabha.webp" alt="Mrs.G.Hemaprabha" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">40</td>
+              <td class="center-align">2687311992</td>
+              <td class="center-align">1-44743789610</td>
+              <td>Mrs.P.Sharmila</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/p-sharmila.webp" alt="Mrs.P.Sharmila" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">41</td>
+              <td class="center-align">2628872002</td>
+              <td class="center-align">1-47948776640</td>
+              <td>Ms.S.Shanmathi</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-shanmathi.webp" alt="Ms.S.Shanmathi" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">42</td>
+              <td class="center-align">2720492003</td>
+              <td class="center-align">1-47948880509</td>
+              <td>Ms.S.Abishree</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/s-abishree.webp" alt="Ms.S.Abishree" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">43</td>
+              <td class="center-align"></td>
+              <td class="center-align">1-46907261722</td>
+              <td>C.Rajesh Kumar</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/c-rajesh-kumar.webp" alt="C.Rajesh Kumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">44</td>
+              <td class="center-align"></td>
+              <td class="center-align"></td>
+              <td>Kousalya.A</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/kousalya-a.webp" alt="Kousalya.A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">45</td>
+              <td class="center-align"></td>
+              <td class="center-align"></td>
+              <td>T. Jayasarangan</td>
+              <td>Assistant Professor</td>
+              <td>UG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/t-jayasarangan.webp" alt="T. Jayasarangan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2635961974</td>
+              <td class="center-align">1-3358044396</td>
+              <td>Dr.Y.Baby Kalpana</td>
+              <td>Professor</td>
+              <td>PG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/y-baby-kalpana.webp" alt="Dr.Y.Baby Kalpana" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2630511975</td>
+              <td class="center-align">1-7521833420</td>
+              <td>Mr.K.Satheesh Kumar</td>
+              <td>Associate Professor</td>
+              <td>PG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/k-satheesh-kumar.webp" alt="Mr.K.Satheesh Kumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2680561997</td>
+              <td class="center-align">1-10608216484</td>
+              <td>Mrs.M.Mohana Priya</td>
+              <td>Assistant Professor</td>
+              <td>PG-Computer Science and Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cse-faculty-images/m-mohana-priya.webp" alt="Mrs.M.Mohana Priya" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"PAC Members":`<h2 style="text-align: center; color: #167a39;"><u>PAC MEMBERS</u></h2>
         <div class="dept-table-wrapper">
@@ -3464,296 +3464,296 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
     `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2615691979</td>
-                <td class="center-align">1-10678375904</td>
-                <td><strong>Dr.Deepa.M</strong></td>
-                <td>Associate Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/deepa-m.webp" alt="Dr.Deepa.M" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2643111988</td>
-                <td class="center-align">1-10678375904</td>
-                <td><strong>Dr.Manikandan.R.P.S</strong></td>
-                <td>Associate Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/manikandan-r-p-s.webp" alt="Dr.Manikandan.R.P.S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2684171983</td>
-                <td class="center-align">1-3557741791</td>
-                <td><strong>Mr.Varun Kumar.B</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/varun-kumar-b.webp" alt="Mr.Varun Kumar.B" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2687691990</td>
-                <td class="center-align">1-3363625760</td>
-                <td><strong>Ms.Sathya Thangavel</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/sathya-thangavel.webp" alt="Ms.Sathya Thangavel" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2619831984</td>
-                <td class="center-align">1-44743789448</td>
-                <td><strong>Ms.Jannathul firthous</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/jannathul-firthous.webp" alt="Ms.Jannathul firthous" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2647841991</td>
-                <td class="center-align">1-231145612</td>
-                <td><strong>Ms.Pavithra.S</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/pavithra-s.webp" alt="Ms.Pavithra.S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2649401992</td>
-                <td class="center-align">1-221478563</td>
-                <td><strong>Ms.Anitha.P</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/anitha-p.webp" alt="Ms.Anitha.P" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2679941998</td>
-                <td class="center-align">1-11622715958</td>
-                <td><strong>Ms.Sugashini.K</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/sugashini-k.webp" alt="Ms.Sugashini.K" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2622241994</td>
-                <td class="center-align">1-214789654</td>
-                <td><strong>Ms.Buvana.M</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/buvana-m.webp" alt="Ms.Buvana.M" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2662321984</td>
-                <td class="center-align">1-43382443881</td>
-                <td><strong>Ms.Brinda.A</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/brinda-a.webp" alt="Ms.Brinda.A" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2690461987</td>
-                <td class="center-align">1-489351743</td>
-                <td><strong>Mr.Ashok Kumar.S</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/ashok-kumar-s.webp" alt="Mr.Ashok Kumar.S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2619091980</td>
-                <td class="center-align">1-2665623273</td>
-                <td><strong>Ms.Premalatha.E</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/premalatha-e.webp" alt="Ms.Premalatha.E" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td class="center-align">2615361988</td>
-                <td class="center-align">1-1475679933</td>
-                <td><strong>Ms.Sathyavathy.P</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/sathyavathy-p.webp" alt="Ms.Sathyavathy.P" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">14</td>
-                <td class="center-align">2685951993</td>
-                <td class="center-align">1-45239718938</td>
-                <td><strong>Ms.Aruna.M</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/aruna-m.webp" alt="Ms.Aruna.M" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">15</td>
-                <td class="center-align">2624591993</td>
-                <td class="center-align">1-45239718949</td>
-                <td><strong>Ms.Suganya.V</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/suganya-v.webp" alt="Ms.Suganya.V" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">16</td>
-                <td class="center-align">2638241993</td>
-                <td class="center-align">1-3557985427</td>
-                <td><strong>Ms.Sandhiya.B</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/sandhiya-b.webp" alt="Ms.Sandhiya.B" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">17</td>
-                <td class="center-align">2690901989</td>
-                <td class="center-align">1-44924886356</td>
-                <td><strong>Mr.Sadhish Chinnapan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/sadhish-chinnapan.webp" alt="Mr.Sadhish Chinnapan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">18</td>
-                <td class="center-align">2648422001</td>
-                <td class="center-align">1-44749288897</td>
-                <td><strong>Ms.Vijalakshmi.S</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/vijalakshmi-s.webp" alt="Ms.Vijalakshmi.S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">19</td>
-                <td class="center-align">2678121983</td>
-                <td class="center-align">1-7440866358</td>
-                <td><strong>Dr.Esther.T</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/esther-t.webp" alt="Dr.Esther.T" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">20</td>
-                <td class="center-align">2672031993</td>
-                <td class="center-align">1-231456327</td>
-                <td><strong>Ms.Dharaniya N G</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/dharaniya-n-g.webp" alt="Ms.Dharaniya N G" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">21</td>
-                <td class="center-align">2677742001</td>
-                <td class="center-align">1-45239719019</td>
-                <td><strong>Ms.Nishmitha K R</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/nishmitha-k-r.webp" alt="Ms.Nishmitha K R" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">22</td>
-                <td class="center-align">2622521992</td>
-                <td class="center-align">1-45239719030</td>
-                <td><strong>Mrs.Saranya M</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/saranya-m.webp" alt="Mrs.Saranya M" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">23</td>
-                <td class="center-align">2645291996</td>
-                <td class="center-align">1-46911815993</td>
-                <td><strong>Ms.Kiruba.S</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/kiruba-s.webp" alt="Ms.Kiruba.S" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">24</td>
-                <td class="center-align">2658931994</td>
-                <td class="center-align">1-4829663262</td>
-                <td><strong>Ms.Gayathri Devi.M</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/gayathri-devi-m.webp" alt="Ms.Gayathri Devi.M" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">25</td>
-                <td class="center-align">2656791995</td>
-                <td class="center-align">1-254696325</td>
-                <td><strong>Ms.Sathya.M</strong></td>
-                <td>Assistant Professor</td>
-                <td>Information Technology</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/it-faculty-images/sathya-m.webp" alt="Ms.Sathya.M" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2615691979</td>
+              <td class="center-align">1-10678375904</td>
+              <td>Dr.Deepa.M</td>
+              <td>ASSOCIATE PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/deepa-m.webp" alt="Dr.Deepa.M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2643111988</td>
+              <td class="center-align">1-10678375904</td>
+              <td>Dr.Manikandan.R.P.S</td>
+              <td>ASSOCIATE PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/manikandan-r-p-s.webp" alt="Dr.Manikandan.R.P.S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2684171983</td>
+              <td class="center-align">1-3557741791</td>
+              <td>Mr.Varun Kumar.B</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/varun-kumar-b.webp" alt="Mr.Varun Kumar.B" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2687691990</td>
+              <td class="center-align">1-3363625760</td>
+              <td>Ms.Sathya Thangavel</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/sathya-thangavel.webp" alt="Ms.Sathya Thangavel" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2619831984</td>
+              <td class="center-align">1-44743789448</td>
+              <td>Ms.Jannathul firthous</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/jannathul-firthous.webp" alt="Ms.Jannathul firthous" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2647841991</td>
+              <td class="center-align">1-231145612</td>
+              <td>Ms. Pavithra.S</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/pavithra-s.webp" alt="Ms. Pavithra.S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2649401992</td>
+              <td class="center-align">1-221478563</td>
+              <td>Ms.Anitha.P</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/anitha-p.webp" alt="Ms.Anitha.P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2679941998</td>
+              <td class="center-align">1-11622715958</td>
+              <td>Ms.Sugashini.K</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/sugashini-k.webp" alt="Ms.Sugashini.K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2622241994</td>
+              <td class="center-align">1-214789654</td>
+              <td>Ms.Buvana.M</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/buvana-m.webp" alt="Ms.Buvana.M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2662321984</td>
+              <td class="center-align">1-43382443881</td>
+              <td>Ms.Brinda.A</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/brinda-a.webp" alt="Ms.Brinda.A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2690461987</td>
+              <td class="center-align">1-489351743</td>
+              <td>Mr.Ashok Kumar.S</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/ashok-kumar-s.webp" alt="Mr.Ashok Kumar.S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2619091980</td>
+              <td class="center-align">1-2665623273</td>
+              <td>Ms.Premalatha.E</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/premalatha-e.webp" alt="Ms.Premalatha.E" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2615361988</td>
+              <td class="center-align">1-1475679933</td>
+              <td>Ms.Sathyavathy.P</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/sathyavathy-p.webp" alt="Ms.Sathyavathy.P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">14</td>
+              <td class="center-align">2685951993</td>
+              <td class="center-align">1-45239718938</td>
+              <td>Ms.Aruna.M</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/aruna-m.webp" alt="Ms.Aruna.M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">15</td>
+              <td class="center-align">2624591993</td>
+              <td class="center-align">1-45239718949</td>
+              <td>Ms.Suganya.V</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/suganya-v.webp" alt="Ms.Suganya.V" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">16</td>
+              <td class="center-align">2638241993</td>
+              <td class="center-align">1-3557985427</td>
+              <td>Ms.Sandhiya.B</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/sandhiya-b.webp" alt="Ms.Sandhiya.B" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">17</td>
+              <td class="center-align">2690901989</td>
+              <td class="center-align">1-44924886356</td>
+              <td>Mr.Sadhish Chinnapan</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/sadhish-chinnapan.webp" alt="Mr.Sadhish Chinnapan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">18</td>
+              <td class="center-align">2648422001</td>
+              <td class="center-align">1-44749288897</td>
+              <td>Ms.Vijalakshmi.S</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/vijalakshmi-s.webp" alt="Ms.Vijalakshmi.S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">19</td>
+              <td class="center-align">2678121983</td>
+              <td class="center-align">1-7440866358</td>
+              <td>Dr.Esther .T</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/esther-t.webp" alt="Dr.Esther .T" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">20</td>
+              <td class="center-align">2672031993</td>
+              <td class="center-align">1-231456327</td>
+              <td>Ms.Dharaniya N G</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/dharaniya-n-g.webp" alt="Ms.Dharaniya N G" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">21</td>
+              <td class="center-align">2677742001</td>
+              <td class="center-align">1-45239719019</td>
+              <td>Ms.Nishmitha K R</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/nishmitha-k-r.webp" alt="Ms.Nishmitha K R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">22</td>
+              <td class="center-align">2622521992</td>
+              <td class="center-align">1-45239719030</td>
+              <td>Mrs.Saranya M</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/saranya-m.webp" alt="Mrs.Saranya M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">23</td>
+              <td class="center-align">2645291996</td>
+              <td class="center-align">1-46911815993</td>
+              <td>Ms.Kiruba.S</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/kiruba-s.webp" alt="Ms.Kiruba.S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">24</td>
+              <td class="center-align">2658931994</td>
+              <td class="center-align">1-4829663262</td>
+              <td>Ms.GAYATHRI DEVI.M</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/gayathri-devi-m.webp" alt="Ms.GAYATHRI DEVI.M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">25</td>
+              <td class="center-align">2656791995</td>
+              <td class="center-align">1-254696325</td>
+              <td>Ms.Sathya.M</td>
+              <td>ASSISTANT PROFESSOR</td>
+              <td>INFORMATION TECHNOLOGY</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/it-faculty-images/sathya-m.webp" alt="Ms.Sathya.M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,Curriculum:`
       <h2 style="text-align: center; color: #167a39;"><u>CURRICULUM &amp; SYLLABUS</u></h2>
@@ -4166,153 +4166,153 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
     `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2631551978</td>
-                <td class="center-align">1-4533208111</td>
-                <td><strong>Dr.S.Gnanasekaran</strong></td>
-                <td>Professor & Head</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/s-gnanasekaran.webp" alt="Dr.S.Gnanasekaran" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2635961980</td>
-                <td class="center-align">1-3358044399</td>
-                <td><strong>Dr.P.Arivalagan</strong></td>
-                <td>Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/p-arivalagan.webp" alt="Dr.P.Arivalagan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2626041982</td>
-                <td class="center-align">1-723065120</td>
-                <td><strong>Dr.G.Perumalsamy</strong></td>
-                <td>Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/g-perumalsamy.webp" alt="Dr.G.Perumalsamy" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631985</td>
-                <td class="center-align">1-3654896350</td>
-                <td><strong>Dr.B.M.Balakrishnan</strong></td>
-                <td>Associate Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/b-m-balakrishnan.webp" alt="Dr.B.M.Balakrishnan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941988</td>
-                <td class="center-align">1-1406772255</td>
-                <td><strong>Mr.B.Saravanan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/b-saravanan.webp" alt="Mr.B.Saravanan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2677491986</td>
-                <td class="center-align">1-3698712470</td>
-                <td><strong>Mr.G.Mahesh</strong></td>
-                <td>Assistant Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/g-mahesh.webp" alt="Mr.G.Mahesh" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2628821992</td>
-                <td class="center-align">1-43381987030</td>
-                <td><strong>Mr.M.Pradeepkumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/m-pradeepkumar.webp" alt="Mr.M.Pradeepkumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2627291995</td>
-                <td class="center-align">1-11622715890</td>
-                <td><strong>Mr.M.Sasikumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/m-sasikumar.webp" alt="Mr.M.Sasikumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2665861996</td>
-                <td class="center-align">1-43381753480</td>
-                <td><strong>Mr.N.Sivaprakash</strong></td>
-                <td>Assistant Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/n-sivaprakash.webp" alt="Mr.N.Sivaprakash" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2616991988</td>
-                <td class="center-align">1-44049412890</td>
-                <td><strong>Mr.R.Karthikeyan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/r-karthikeyan.webp" alt="Mr.R.Karthikeyan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2624681990</td>
-                <td class="center-align">1-44749288825</td>
-                <td><strong>Mr.T.Sathishkumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/t-sathishkumar.webp" alt="Mr.T.Sathishkumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2633561988</td>
-                <td class="center-align">1-43381753868</td>
-                <td><strong>Mr.V.Vignesh</strong></td>
-                <td>Assistant Professor</td>
-                <td>Mechanical Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/mech-faculty-images/v-vignesh.webp" alt="Mr.V.Vignesh" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2653051987</td>
+              <td class="center-align">1-7512384603</td>
+              <td>Dr.S.Gnanasekaran</td>
+              <td>Associate Professor &amp; HOD</td>
+              <td>UG – Mechanical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/s-gnanasekaran.webp" alt="Dr.S.Gnanasekaran" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2624561979</td>
+              <td class="center-align">1-3602073590</td>
+              <td>Dr.P. Arivalagan</td>
+              <td>Professor</td>
+              <td>UG – Mechanical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/p-arivalagan.webp" alt="Dr.P. Arivalagan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2697411992</td>
+              <td class="center-align">1-3566465895</td>
+              <td>Dr. R. Karthikeyan</td>
+              <td>Assistant Professor</td>
+              <td>UG – Mechanical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/r-karthikeyan.webp" alt="Dr. R. Karthikeyan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2645261991</td>
+              <td class="center-align">1-2630171293</td>
+              <td>Mr.V. Vignesh</td>
+              <td>Assistant Professor</td>
+              <td>UG – Mechanical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/v-vignesh.webp" alt="Mr.V. Vignesh" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2639471988</td>
+              <td class="center-align">1-9520465032</td>
+              <td>Dr T. Sathishkumar</td>
+              <td>Assistant Professor</td>
+              <td>UG – Mechanical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/t-sathishkumar.webp" alt="Dr T. Sathishkumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2672941990</td>
+              <td class="center-align">1-47940813097</td>
+              <td>Dr G Perumalsamy</td>
+              <td>Assistant Professor</td>
+              <td>PG – Mechanical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/g-perumalsamy.webp" alt="Dr G Perumalsamy" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2677551996</td>
+              <td class="center-align">1-47948661704</td>
+              <td>Dr.B. Saravanan</td>
+              <td>Assistant Professor</td>
+              <td>PG – Mechanical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/b-saravanan.webp" alt="Dr.B. Saravanan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2646551979</td>
+              <td class="center-align">1-762420695</td>
+              <td>Dr.G. Mahesh</td>
+              <td>Professor</td>
+              <td>PG – Mechanical Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/g-mahesh.webp" alt="Dr.G. Mahesh" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2684141976</td>
+              <td class="center-align">1-44954561548</td>
+              <td>Mr.B M Balakrishnan</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/b-m-balakrishnan.webp" alt="Mr.B M Balakrishnan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2628601992</td>
+              <td class="center-align">1-9485032309</td>
+              <td>Mr.M. Sasikumar</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/m-sasikumar.webp" alt="Mr.M. Sasikumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2644341992</td>
+              <td class="center-align">1-3655809705</td>
+              <td>Mr.N Sivaprakash</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/n-sivaprakash.webp" alt="Mr.N Sivaprakash" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2698201996</td>
+              <td class="center-align">1-46951434955</td>
+              <td>Mr M Pradeepkumar</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/mech-faculty-images/m-pradeepkumar.webp" alt="Mr M Pradeepkumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"PAC Members":`<h2 style="text-align: center; color: #167a39;"><u>PAC MEMBERS</u></h2>
         <div class="dept-table-wrapper">
@@ -4761,164 +4761,164 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
     `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2631551975</td>
-                <td class="center-align">1-4533208120</td>
-                <td><strong>Dr.K.Madheswaran</strong></td>
-                <td>Professor & Head</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/madheswaran-k.webp" alt="Dr.K.Madheswaran" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2635961985</td>
-                <td class="center-align">1-3358044410</td>
-                <td><strong>Mr.K.Saravanakumar</strong></td>
-                <td>Associate Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/saravana-kumar-k.webp" alt="Mr.K.Saravanakumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2626041988</td>
-                <td class="center-align">1-723065130</td>
-                <td><strong>Mr.A.Gokul</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/gokul-a.webp" alt="Mr.A.Gokul" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631989</td>
-                <td class="center-align">1-3654896360</td>
-                <td><strong>Mr.D.Jenickson</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/jenickson-d.webp" alt="Mr.D.Jenickson" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941991</td>
-                <td class="center-align">1-1406772265</td>
-                <td><strong>Mr.S.Lakshminarayanan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/lakhminarayanan-s.webp" alt="Mr.S.Lakshminarayanan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2677491990</td>
-                <td class="center-align">1-3698712480</td>
-                <td><strong>Mr.R.Praveen</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/praveen-r.webp" alt="Mr.R.Praveen" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2628821995</td>
-                <td class="center-align">1-43381987040</td>
-                <td><strong>Mr.Ranjithkumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/ranjithkumar.webp" alt="Mr.Ranjithkumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2627291997</td>
-                <td class="center-align">1-11622715900</td>
-                <td><strong>Mr.D.Samuel Abraham</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/samuel-abraham-d.webp" alt="Mr.D.Samuel Abraham" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2665861998</td>
-                <td class="center-align">1-43381753490</td>
-                <td><strong>Mrs.C.V.Saranya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/saranya-c-v.webp" alt="Mrs.C.V.Saranya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2616991992</td>
-                <td class="center-align">1-44049412900</td>
-                <td><strong>Mr.Sathyakumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/sathyakumar.webp" alt="Mr.Sathyakumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2624681995</td>
-                <td class="center-align">1-44749288835</td>
-                <td><strong>Mr.V.Sre Adethya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/sre-adethya-v.webp" alt="Mr.V.Sre Adethya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2633561993</td>
-                <td class="center-align">1-43381753878</td>
-                <td><strong>Mr.D.Sri Ruban</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/sri-ruban-d.webp" alt="Mr.D.Sri Ruban" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td class="center-align">2694991994</td>
-                <td class="center-align">1-44749287895</td>
-                <td><strong>Mr.P.Suresh Kumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Civil Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/civil-faculty-images/suresh-kumar-p.webp" alt="Mr.P.Suresh Kumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2689731987</td>
+              <td class="center-align">1-2063711211</td>
+              <td>Dr.M.G.Ranjithkumar</td>
+              <td>Associate Professor</td>
+              <td>UG-Civil Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/ranjithkumar.webp" alt="Dr.M.G.Ranjithkumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2672051985</td>
+              <td class="center-align">1-2185952900</td>
+              <td>Dr.N.Sathyakumar</td>
+              <td>Assistant Professor</td>
+              <td>UG-Civil Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/sathyakumar.webp" alt="Dr.N.Sathyakumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2643791990</td>
+              <td class="center-align">1-3607573415</td>
+              <td>Mr.Sri Ruban D</td>
+              <td>Assistant Professor</td>
+              <td>UG-Civil Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/sri-ruban-d.webp" alt="Mr.Sri Ruban D" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2692251992</td>
+              <td class="center-align">1-11328337696</td>
+              <td>Mrs.Saranya C V</td>
+              <td>Assistant Professor</td>
+              <td>UG-Civil Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/saranya-c-v.webp" alt="Mrs.Saranya C V" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2665241989</td>
+              <td class="center-align">1-3718019553</td>
+              <td>Mr.Samuel Abraham D</td>
+              <td>Assistant Professor</td>
+              <td>UG-Civil Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/samuel-abraham-d.webp" alt="Mr.Samuel Abraham D" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2637501999</td>
+              <td class="center-align">1-46752868440</td>
+              <td>Mr.Gokul A</td>
+              <td>Assistant Professor</td>
+              <td>UG-Civil Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/gokul-a.webp" alt="Mr.Gokul A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2699251992</td>
+              <td class="center-align">1-4616424489</td>
+              <td>Dr.Lakhminarayanan S</td>
+              <td>Assistant Professor</td>
+              <td>UG-Civil Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/lakhminarayanan-s.webp" alt="Dr.Lakhminarayanan S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2690121990</td>
+              <td class="center-align">1-3607277073</td>
+              <td>Mr.Suresh Kumar P</td>
+              <td>Assistant Professor</td>
+              <td>UG-General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/suresh-kumar-p.webp" alt="Mr.Suresh Kumar P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2619971994</td>
+              <td class="center-align">1-7377172201</td>
+              <td>Mr.Praveen R</td>
+              <td>Assistant Professor</td>
+              <td>UG-General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/praveen-r.webp" alt="Mr.Praveen R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2730422002</td>
+              <td class="center-align">1-47948552416</td>
+              <td>Mr.Jenickson D</td>
+              <td>Assistant Professor</td>
+              <td>UG-General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/jenickson-d.webp" alt="Mr.Jenickson D" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2684321979</td>
+              <td class="center-align">1-7462388855</td>
+              <td>Dr.Madheswaran K</td>
+              <td>Professor</td>
+              <td>PG-Structural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/madheswaran-k.webp" alt="Dr.Madheswaran K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2657341992</td>
+              <td class="center-align">1-4644621844</td>
+              <td>Mr.Sre Adethya V</td>
+              <td>Assistant Professor</td>
+              <td>PG-Structural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/sre-adethya-v.webp" alt="Mr.Sre Adethya V" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2686921984</td>
+              <td class="center-align">1-1419208468</td>
+              <td>Mr.Saravana Kumar K</td>
+              <td>Assistant Professor</td>
+              <td>PG-Structural Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/civil-faculty-images/saravana-kumar-k.webp" alt="Mr.Saravana Kumar K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"PAC Members":`<h2 style="text-align: center; color: #167a39;"><u>PAC MEMBERS</u></h2>
         <div class="dept-table-wrapper">
@@ -5248,197 +5248,197 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
     `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2631551972</td>
-                <td class="center-align">1-4533208135</td>
-                <td><strong>Dr.G.Sundar</strong></td>
-                <td>Professor & Head</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/g-sundar.webp" alt="Dr.G.Sundar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2635961978</td>
-                <td class="center-align">1-3358044425</td>
-                <td><strong>Dr.V.Sampath Kumar</strong></td>
-                <td>Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/vankadara-sampath-kumar.webp" alt="Dr.V.Sampath Kumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2626041985</td>
-                <td class="center-align">1-723065145</td>
-                <td><strong>Mr.C.Infant Vinoth</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/c-infant-vinoth.webp" alt="Mr.C.Infant Vinoth" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631988</td>
-                <td class="center-align">1-3654896375</td>
-                <td><strong>Mrs.C.Madhivadhana</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/c-madhivadhana.webp" alt="Mrs.C.Madhivadhana" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941990</td>
-                <td class="center-align">1-1406772275</td>
-                <td><strong>Mr.G.Ananda Babu</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/g-ananda-babu.webp" alt="Mr.G.Ananda Babu" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2677491989</td>
-                <td class="center-align">1-3698712490</td>
-                <td><strong>Mr.K.Hari</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/k-hari.webp" alt="Mr.K.Hari" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2628821996</td>
-                <td class="center-align">1-43381987050</td>
-                <td><strong>Ms.M.A.Varsha</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/m-a-varsha.webp" alt="Ms.M.A.Varsha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2627291999</td>
-                <td class="center-align">1-11622715910</td>
-                <td><strong>Ms.M.Janani</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/m-janani.webp" alt="Ms.M.Janani" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2665861997</td>
-                <td class="center-align">1-43381753500</td>
-                <td><strong>Mrs.M.Priyanka Gandhi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/m-priyanka-gandhi.webp" alt="Mrs.M.Priyanka Gandhi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2616991994</td>
-                <td class="center-align">1-44049412910</td>
-                <td><strong>Mrs.N.Rajarajeswari</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/n-rajarajeswari.webp" alt="Mrs.N.Rajarajeswari" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2624681993</td>
-                <td class="center-align">1-44749288845</td>
-                <td><strong>Mr.P.Kalidass</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/p-kalidass.webp" alt="Mr.P.Kalidass" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2633561991</td>
-                <td class="center-align">1-43381753888</td>
-                <td><strong>Mr.R.Kathiresan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/r-kathiresan.webp" alt="Mr.R.Kathiresan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td class="center-align">2694991995</td>
-                <td class="center-align">1-44749287905</td>
-                <td><strong>Mrs.R.Madhuvanthani</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/r-madhuvanthani.webp" alt="Mrs.R.Madhuvanthani" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">14</td>
-                <td class="center-align">2632322002</td>
-                <td class="center-align">1-44749289105</td>
-                <td><strong>Ms.S.Abirami Sree</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/s-abirami-sree.webp" alt="Ms.S.Abirami Sree" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">15</td>
-                <td class="center-align">2614141988</td>
-                <td class="center-align">1-44123595200</td>
-                <td><strong>Mrs.S.Ruby</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/s-ruby.webp" alt="Mrs.S.Ruby" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">16</td>
-                <td class="center-align">2619301976</td>
-                <td class="center-align">1-45332080535</td>
-                <td><strong>Mr.S.Saran Karthick</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electrical and Electronics Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/eee-faculty-images/s-saran-karthick.webp" alt="Mr.S.Saran Karthick" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2623211979</td>
+              <td class="center-align">1-3185915530</td>
+              <td>Dr.G.Sundar</td>
+              <td>Professor &amp; Head</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/g-sundar.webp" alt="Dr.G.Sundar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2646141991</td>
+              <td class="center-align">1-7462733127</td>
+              <td>Dr.C.Infant Vinoth</td>
+              <td>Associate Professor</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/c-infant-vinoth.webp" alt="Dr.C.Infant Vinoth" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2615311991</td>
+              <td class="center-align">1-44742705261</td>
+              <td>Dr.R.Madhuvanthani</td>
+              <td>AssistantProfessor</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/r-madhuvanthani.webp" alt="Dr.R.Madhuvanthani" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2670461990</td>
+              <td class="center-align">1-2629953998</td>
+              <td>Mrs.M.Janani</td>
+              <td>AssistantProfessor</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/m-janani.webp" alt="Mrs.M.Janani" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2695831982</td>
+              <td class="center-align">1-3858465</td>
+              <td>Mrs.S.Ruby</td>
+              <td>AssistantProfessor</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/s-ruby.webp" alt="Mrs.S.Ruby" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2681151989</td>
+              <td class="center-align">1-47948661352</td>
+              <td>Mrs.C.Madhivadhana</td>
+              <td>AssistantProfessor</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/c-madhivadhana.webp" alt="Mrs.C.Madhivadhana" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2686061997</td>
+              <td class="center-align">1-10540544511</td>
+              <td>Ms.M.Priyanka Gandhi</td>
+              <td>AssistantProfessor</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/m-priyanka-gandhi.webp" alt="Ms.M.Priyanka Gandhi" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2639811987</td>
+              <td class="center-align">1-7521838252</td>
+              <td>Mr.P.Kalidass</td>
+              <td>AssistantProfessor</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/p-kalidass.webp" alt="Mr.P.Kalidass" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2769922002</td>
+              <td class="center-align">1-47948848532</td>
+              <td>Ms.M.A.Varsha</td>
+              <td>AssistantProfessor</td>
+              <td>UG-Electricaland Electronics Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/m-a-varsha.webp" alt="Ms.M.A.Varsha" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2678651991</td>
+              <td class="center-align">1-2023665</td>
+              <td>Dr.Vankadara Sampath Kumar</td>
+              <td>Associate Professor</td>
+              <td>PG-Embedded System Technologies</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/vankadara-sampath-kumar.webp" alt="Dr.Vankadara Sampath Kumar" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2610481998</td>
+              <td class="center-align">1-46885493353</td>
+              <td>Mrs.S.Abirami Sree</td>
+              <td>AssistantProfessor</td>
+              <td>PG-Embedded System Technologies</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/s-abirami-sree.webp" alt="Mrs.S.Abirami Sree" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2665772002</td>
+              <td class="center-align">1-47942539079</td>
+              <td>Mr.S.Saran Karthick</td>
+              <td>Assistant Professor</td>
+              <td>PG-Embedded System Technologies</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/s-saran-karthick.webp" alt="Mr.S.Saran Karthick" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2643251989</td>
+              <td class="center-align">1-7489562625</td>
+              <td>Mr.K.Hari</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/k-hari.webp" alt="Mr.K.Hari" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">14</td>
+              <td class="center-align">2612051987</td>
+              <td class="center-align">1-43847477593</td>
+              <td>Mr.G.Ananda Babu</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/g-ananda-babu.webp" alt="Mr.G.Ananda Babu" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">15</td>
+              <td class="center-align">2675361979</td>
+              <td class="center-align">1-47942539048</td>
+              <td>Mrs.N.Rajarajeswari</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/n-rajarajeswari.webp" alt="Mrs.N.Rajarajeswari" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">16</td>
+              <td class="center-align">2638551989</td>
+              <td class="center-align">1-4641759766</td>
+              <td>Mr.R.Kathiresan</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/eee-faculty-images/r-kathiresan.webp" alt="Mr.R.Kathiresan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,Curriculum:`
       <h2 style="text-align: center; color: #167a39;"><u>CURRICULUM &amp; SYLLABUS</u></h2>
@@ -5690,340 +5690,340 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
     `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2631551970</td>
-                <td class="center-align">1-4533208150</td>
-                <td><strong>Dr.P.Sivakumar</strong></td>
-                <td>Professor & Head</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/sivakumar-p.webp" alt="Dr.P.Sivakumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2635961976</td>
-                <td class="center-align">1-3358044440</td>
-                <td><strong>Dr.K.R.Remya</strong></td>
-                <td>Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/remya-k-r.webp" alt="Dr.K.R.Remya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2626041986</td>
-                <td class="center-align">1-723065155</td>
-                <td><strong>Mr.Akarsh S. Kumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/akarsh-s-kumar.webp" alt="Mr.Akarsh S. Kumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631987</td>
-                <td class="center-align">1-3654896385</td>
-                <td><strong>Mr.L.Arun</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/arun-l.webp" alt="Mr.L.Arun" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941989</td>
-                <td class="center-align">1-1406772285</td>
-                <td><strong>Mr.S.Boopathy</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/boopathy-s.webp" alt="Mr.S.Boopathy" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2677491988</td>
-                <td class="center-align">1-3698712498</td>
-                <td><strong>Mrs.P.Brinda</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/brinda-p.webp" alt="Mrs.P.Brinda" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2628821993</td>
-                <td class="center-align">1-43381987060</td>
-                <td><strong>Mr.P.Dhilipkumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/dhilipkumar-p.webp" alt="Mr.P.Dhilipkumar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2627291997</td>
-                <td class="center-align">1-11622715920</td>
-                <td><strong>Mrs.P.Eswari</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/eswari-p.webp" alt="Mrs.P.Eswari" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2665861996</td>
-                <td class="center-align">1-43381753510</td>
-                <td><strong>Mrs.S.Hemalatha</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/hemalatha-s.webp" alt="Mrs.S.Hemalatha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2616991993</td>
-                <td class="center-align">1-44049412920</td>
-                <td><strong>Mr.Karthikeyan Vairavel</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/karthikeyan-vairavel.webp" alt="Mr.Karthikeyan Vairavel" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2624681991</td>
-                <td class="center-align">1-44749288855</td>
-                <td><strong>Mr.R.Mahendar</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/mahendar-r.webp" alt="Mr.R.Mahendar" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2633561989</td>
-                <td class="center-align">1-43381753898</td>
-                <td><strong>Mr.T.Maheswaran</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/maheswaran-t.webp" alt="Mr.T.Maheswaran" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td class="center-align">2694991993</td>
-                <td class="center-align">1-44749287915</td>
-                <td><strong>Mr.M.Mohamed Naufal</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/mohamed-naufal-m.webp" alt="Mr.M.Mohamed Naufal" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">14</td>
-                <td class="center-align">2632322000</td>
-                <td class="center-align">1-44749289115</td>
-                <td><strong>Mrs.K.Packiyam</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/packiyam-k.webp" alt="Mrs.K.Packiyam" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">15</td>
-                <td class="center-align">2614141986</td>
-                <td class="center-align">1-44123595210</td>
-                <td><strong>Mrs.K.Parimaladevi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/parimaladevi-k.webp" alt="Mrs.K.Parimaladevi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">16</td>
-                <td class="center-align">2619301974</td>
-                <td class="center-align">1-45332080545</td>
-                <td><strong>Mr.G.Prabhu</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/prabhu-g.webp" alt="Mr.G.Prabhu" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">17</td>
-                <td class="center-align">2624761991</td>
-                <td class="center-align">1-4795532265</td>
-                <td><strong>Mrs.L.Prasanna Mariya</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/prasanna-mariya-l.webp" alt="Mrs.L.Prasanna Mariya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">18</td>
-                <td class="center-align">2696691997</td>
-                <td class="center-align">1-44748929605</td>
-                <td><strong>Mrs.C.Prema</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/prema-c.webp" alt="Mrs.C.Prema" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">19</td>
-                <td class="center-align">2662342001</td>
-                <td class="center-align">1-44073171800</td>
-                <td><strong>Mrs.R.Sudha</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/r-sudha.webp" alt="Mrs.R.Sudha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">20</td>
-                <td class="center-align">2672221991</td>
-                <td class="center-align">1-46907261550</td>
-                <td><strong>Mrs.R.Ramalakshmi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/ramalakshmi-r.webp" alt="Mrs.R.Ramalakshmi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">21</td>
-                <td class="center-align">2620762004</td>
-                <td class="center-align">1-46905827850</td>
-                <td><strong>Mr.S.V.Ramanan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/ramanan-s-v.webp" alt="Mr.S.V.Ramanan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">22</td>
-                <td class="center-align">2659611991</td>
-                <td class="center-align">1-44816211545</td>
-                <td><strong>Mrs.T.Renita Pearlin</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/renita-pearlin-t.webp" alt="Mrs.T.Renita Pearlin" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">23</td>
-                <td class="center-align">2622411997</td>
-                <td class="center-align">1-4647070180</td>
-                <td><strong>Mrs.A.Renukadevi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/renukadevi-a.webp" alt="Mrs.A.Renukadevi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">24</td>
-                <td class="center-align">2655071991</td>
-                <td class="center-align">1-47948889385</td>
-                <td><strong>Mr.Sankar Ganesh</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/sankar-ganesh.webp" alt="Mr.Sankar Ganesh" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">25</td>
-                <td class="center-align">2677481991</td>
-                <td class="center-align">1-12145504755</td>
-                <td><strong>Mrs.K.Sridevi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/sridevi-k.webp" alt="Mrs.K.Sridevi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">26</td>
-                <td class="center-align">2654391993</td>
-                <td class="center-align">1-2299912265</td>
-                <td><strong>Mrs.C.S.Thaarani</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/thaarani-c-s.webp" alt="Mrs.C.S.Thaarani" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">27</td>
-                <td class="center-align">2660932000</td>
-                <td class="center-align">1-44072931050</td>
-                <td><strong>Mr.S.Thirumurugan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/thirumurugan-s.webp" alt="Mr.S.Thirumurugan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">28</td>
-                <td class="center-align">2646841995</td>
-                <td class="center-align">1-9316597220</td>
-                <td><strong>Mr.Thirumurugan</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/thirumurugan.webp" alt="Mr.Thirumurugan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">29</td>
-                <td class="center-align">2654562003</td>
-                <td class="center-align">1-45332080555</td>
-                <td><strong>Mrs.R.Vasanthi</strong></td>
-                <td>Assistant Professor</td>
-                <td>Electronics and Communication Engineering</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-faculty-images/vasanthi-r.webp" alt="Mrs.R.Vasanthi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2670301978</td>
+              <td class="center-align">1-7376515557</td>
+              <td>Dr. SIVAKUMAR P</td>
+              <td>Professor &amp; Head</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/sivakumar-p.webp" alt="Dr. SIVAKUMAR P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2768451974</td>
+              <td class="center-align">1-455307822</td>
+              <td>Dr. THIRUMURUGAN</td>
+              <td>Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/thirumurugan.webp" alt="Dr. THIRUMURUGAN" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2681711981</td>
+              <td class="center-align">1-3686466753</td>
+              <td>Mrs. REMYA K R</td>
+              <td>Associate Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/remya-k-r.webp" alt="Mrs. REMYA K R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2656031983</td>
+              <td class="center-align">1-454406731</td>
+              <td>Dr. R SUDHA</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/r-sudha.webp" alt="Dr. R SUDHA" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2618991977</td>
+              <td class="center-align">1-3217871022</td>
+              <td>Dr. SANKAR GANESH</td>
+              <td>Associate Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/sankar-ganesh.webp" alt="Dr. SANKAR GANESH" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2635341987</td>
+              <td class="center-align">1-7323842508</td>
+              <td>Dr. RAMANAN S V</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/ramanan-s-v.webp" alt="Dr. RAMANAN S V" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2695161986</td>
+              <td class="center-align">1-2187127713</td>
+              <td>Mr. MAHESWARAN T</td>
+              <td>Associate Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/maheswaran-t.webp" alt="Mr. MAHESWARAN T" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2676101985</td>
+              <td class="center-align">1-45328198669</td>
+              <td>Mrs. PREMA C</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/prema-c.webp" alt="Mrs. PREMA C" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2669471997</td>
+              <td class="center-align">1-10583017744</td>
+              <td>Mrs. HEMALATHA S</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/hemalatha-s.webp" alt="Mrs. HEMALATHA S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2674921976</td>
+              <td class="center-align">1-3372404488</td>
+              <td>Mrs. VASANTHI R</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/vasanthi-r.webp" alt="Mrs. VASANTHI R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2653431997</td>
+              <td class="center-align">1-44749561174</td>
+              <td>Mr.THIRUMURUGAN S</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/thirumurugan-s.webp" alt="Mr.THIRUMURUGAN S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2612872001</td>
+              <td class="center-align">1-47816625431</td>
+              <td>Ms.THAARANI C S</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/thaarani-c-s.webp" alt="Ms.THAARANI C S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2642432001</td>
+              <td class="center-align">1-46885493235</td>
+              <td>Mr. AKARSH S KUMAR</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/akarsh-s-kumar.webp" alt="Mr. AKARSH S KUMAR" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">14</td>
+              <td class="center-align">2655351987</td>
+              <td class="center-align">1-7531842783</td>
+              <td>Mr. KARTHIKEYAN VAIRAVEL</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/karthikeyan-vairavel.webp" alt="Mr. KARTHIKEYAN VAIRAVEL" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">15</td>
+              <td class="center-align">2612631990</td>
+              <td class="center-align">1-46875393245</td>
+              <td>Mr. MAHENDAR R</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/mahendar-r.webp" alt="Mr. MAHENDAR R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">16</td>
+              <td class="center-align">2691621988</td>
+              <td class="center-align">1-73867453456</td>
+              <td>Mr. PRABHU G</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/prabhu-g.webp" alt="Mr. PRABHU G" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">17</td>
+              <td class="center-align">2612071980</td>
+              <td class="center-align">1-7654082134</td>
+              <td>Mrs. PARIMALADEVI K</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/parimaladevi-k.webp" alt="Mrs. PARIMALADEVI K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">18</td>
+              <td class="center-align">2645421981</td>
+              <td class="center-align">1-26438491167</td>
+              <td>Mrs. RENUKADEVI A</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/renukadevi-a.webp" alt="Mrs. RENUKADEVI A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">19</td>
+              <td class="center-align">2652501986</td>
+              <td class="center-align">1-43868320311</td>
+              <td>Mrs. PACKIYAM K</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/packiyam-k.webp" alt="Mrs. PACKIYAM K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">20</td>
+              <td class="center-align">2637271999</td>
+              <td class="center-align">1-46593215587</td>
+              <td>Mr. ARUN L</td>
+              <td>Assistant Professor</td>
+              <td>Electronics and Communication Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/arun-l.webp" alt="Mr. ARUN L" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">21</td>
+              <td class="center-align">2612201991</td>
+              <td class="center-align">1-46948459426</td>
+              <td>Mrs. BRINDA P</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/brinda-p.webp" alt="Mrs. BRINDA P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">22</td>
+              <td class="center-align">2651041998</td>
+              <td class="center-align">1-43988376203</td>
+              <td>Mrs. PRASANNA MARIYA L</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/prasanna-mariya-l.webp" alt="Mrs. PRASANNA MARIYA L" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">23</td>
+              <td class="center-align">2692481992</td>
+              <td class="center-align">1-43988376203</td>
+              <td>Mrs. RENITA PEARLIN T</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/renita-pearlin-t.webp" alt="Mrs. RENITA PEARLIN T" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">24</td>
+              <td class="center-align">2641011989</td>
+              <td class="center-align">1-2628672760</td>
+              <td>Mrs. RAMALAKSHMI R</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/ramalakshmi-r.webp" alt="Mrs. RAMALAKSHMI R" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">25</td>
+              <td class="center-align">2694801988</td>
+              <td class="center-align">1-2187311645</td>
+              <td>Mr. BOOPATHY S</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/boopathy-s.webp" alt="Mr. BOOPATHY S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">26</td>
+              <td class="center-align">2671361982</td>
+              <td class="center-align">1-1476614793</td>
+              <td>Mrs. ESWARI P</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/eswari-p.webp" alt="Mrs. ESWARI P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2692721992</td>
+              <td class="center-align">1-4660202034</td>
+              <td>Dr. DHILIPKUMAR P</td>
+              <td>Associate Professor</td>
+              <td>VLSI Design</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/dhilipkumar-p.webp" alt="Dr. DHILIPKUMAR P" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2659451989</td>
+              <td class="center-align">1-11332706582</td>
+              <td>Mrs. SRIDEVI K</td>
+              <td>Assistant Professor</td>
+              <td>VLSI Design</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/sridevi-k.webp" alt="Mrs. SRIDEVI K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2650732002</td>
+              <td class="center-align">1-46907261493</td>
+              <td>Mr. MOHAMED NAUFAL M</td>
+              <td>Assistant Professor</td>
+              <td>VLSI Design</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-faculty-images/mohamed-naufal-m.webp" alt="Mr. MOHAMED NAUFAL M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"PAC Members":`<h2 style="text-align: center; color: #167a39;"><u>PAC MEMBERS</u></h2>
         <div class="dept-table-wrapper">
@@ -6429,152 +6429,160 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
         </ul>
     `,"Faculty Profile":`<h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Qualification</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td><strong>Dr. G. Sarojini</strong></td>
-                <td>Associate Professor and Head</td>
-                <td>M.E., Ph.D</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/g-sarojini.png" alt="Dr. G. Sarojini" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td><strong>Dr.N.Sridhar</strong></td>
-                <td>Professor</td>
-                <td>M.E.,Ph.D</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/n-sridhar.png" alt="Dr.N.Sridhar" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td><strong>Dr.S.Geetapriya</strong></td>
-                <td>Professor</td>
-                <td>M.Tech., Ph.D</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/s-geetapriya.png" alt="Dr.S.Geetapriya" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td><strong>Dr. A. Allwyn Sundarraj</strong></td>
-                <td>Associate Professor</td>
-                <td>M.Tech., Ph.D</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/a-allwyn-sundarraj.png" alt="Dr. A. Allwyn Sundarraj" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td><strong>Dr. G. Pratap Kumar</strong></td>
-                <td>Associate Professor</td>
-                <td>M.Tech., Ph.D</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/g-pratap-kumar.png" alt="Dr. G. Pratap Kumar" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td><strong>Dr. J. Srimathi</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.Tech., Ph.D</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/j-srimathi.png" alt="Dr. J. Srimathi" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td><strong>Dr.Ramesh Sharma</strong></td>
-                <td>Assistant professor</td>
-                <td>M.Tech., Ph.D</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/ramesh-sharma.png" alt="Dr.Ramesh Sharma" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td><strong>Mrs.S. Shamily</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.Tech</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/s-shamily.png" alt="Mrs.S. Shamily" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td><strong>Mr.KR.Rakhavan</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.Tech</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/kr-rakhavan.png" alt="Mr.KR.Rakhavan" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td><strong>Mr.K.Krishna Kumar</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.Tech</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/k-krishna-kumar.png" alt="Mr.K.Krishna Kumar" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td><strong>Mr. V.Hariharan</strong></td>
-                <td>Assistant Professor</td>
-                <td>M. Tech</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/v-hariharan.png" alt="Mr. V.Hariharan" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td><strong>Ms.E.Swetha</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.Tech</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/e-swetha.png" alt="Ms.E.Swetha" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td><strong>Mr. S. Tamilselvan</strong></td>
-                <td>Assistant Professor</td>
-                <td>M. Tech</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/s-tamilselvan.png" alt="Mr. S. Tamilselvan" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">14</td>
-                <td><strong>Ms. K.S.Krithiga</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.Tech</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/k-s-krithiga.png" alt="Ms. K.S.Krithiga" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">15</td>
-                <td><strong>Mrs. A. Mathivani</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.E., (Ph.D)</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/a-mathivani.png" alt="Mrs. A. Mathivani" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">16</td>
-                <td><strong>Ms. S.Keerthana</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.Tech</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/s-keerthana.png" alt="Ms. S.Keerthana" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">17</td>
-                <td><strong>Ms. J. Thiruppavai</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.E.</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/j-thiruppavai.png" alt="Ms. J. Thiruppavai" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">18</td>
-                <td><strong>Dr. G.Buvaneshwari</strong></td>
-                <td>Assistant Professor</td>
-                <td>M.Sc., Ph.D</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/g-buvaneshwari.png" alt="Dr. G.Buvaneshwari" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">19</td>
-                <td><strong>Mrs. R. Sinthiya</strong></td>
-                <td>Assistant professor</td>
-                <td>M.Tech., (Ph.D)</td>
-                <td class="center-align"><img src="/faculty/food-faculty-images/r-sinthiya.png" alt="Mrs. R. Sinthiya" class="faculty-passport-img" loading="lazy"></td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2677761999</td>
+              <td class="center-align">1-46929044261</td>
+              <td>Dr. Kavithakani A</td>
+              <td>Assistant Professor</td>
+              <td>UG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2619021990</td>
+              <td class="center-align">1-46929044506</td>
+              <td>Mrs. Sujitha M</td>
+              <td>Assistant Professor</td>
+              <td>UG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2614151992</td>
+              <td class="center-align">1-9314473098</td>
+              <td>Ms. Nageswari G</td>
+              <td>Assistant Professor</td>
+              <td>UG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2615452000</td>
+              <td class="center-align">1-46930682143</td>
+              <td>Ms. Krithika C K</td>
+              <td>Assistant Professor</td>
+              <td>UG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2628942001</td>
+              <td class="center-align">1-44954561601</td>
+              <td>Ms. Jyothika V</td>
+              <td>Assistant Professor</td>
+              <td>UG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2683612002</td>
+              <td class="center-align">1-44953570204</td>
+              <td>Ms. Preetha Rahel P</td>
+              <td>Assistant Professor</td>
+              <td>UG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2655212001</td>
+              <td class="center-align">1-44953570187</td>
+              <td>Ms. Vishnu Priya R</td>
+              <td>Assistant Professor</td>
+              <td>UG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2680402001</td>
+              <td class="center-align">1-45332080468</td>
+              <td>Ms. Shwetha P</td>
+              <td>Assistant Professor</td>
+              <td>PG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2618762001</td>
+              <td class="center-align">1-46933391750</td>
+              <td>Mr. Srithar S</td>
+              <td>Assistant Professor</td>
+              <td>PG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2720281988</td>
+              <td class="center-align">1-47950425980</td>
+              <td>Dr. Sagar Arjun Nalawade</td>
+              <td>Associate Professor</td>
+              <td>PG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2730022002</td>
+              <td class="center-align">1-47948552409</td>
+              <td>Ms.Yogasri G</td>
+              <td>Assistant Professor</td>
+              <td>PG – Food Technology</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2647151986</td>
+              <td class="center-align">1-44954561594</td>
+              <td>Dr. S. Ramalakshmi</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2651741992</td>
+              <td class="center-align">1-47940813081</td>
+              <td>Dr. Suruthi Saraswathi G</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>`,"PAC Members":`<h2 style="text-align: center; color: #167a39;"><u>PAC MEMBERS</u></h2>
         <div class="dept-table-wrapper">
           <table class="dept-data-table">
@@ -6939,263 +6947,263 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
       `,"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2682772005</td>
-                <td class="center-align">1-452910125</td>
-                <td><strong>Dr.S.Sureshu</strong></td>
-                <td>Professor & Head</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/sureshu-s.webp" alt="Dr.S.Sureshu" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2655941992</td>
-                <td class="center-align">1-1406772250</td>
-                <td><strong>Mrs.N.Punnagai</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/punnagai-n.webp" alt="Mrs.N.Punnagai" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2677491988</td>
-                <td class="center-align">1-3698712465</td>
-                <td><strong>Mr.S.Robert Kingsly</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/robert-kingsly-s.webp" alt="Mr.S.Robert Kingsly" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628821998</td>
-                <td class="center-align">1-43381987022</td>
-                <td><strong>Mrs.S.Geetha</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/geetha-s.webp" alt="Mrs.S.Geetha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2627292002</td>
-                <td class="center-align">1-11622715886</td>
-                <td><strong>Mrs.K.Dhivya</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/dhivya-k.webp" alt="Mrs.K.Dhivya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">6</td>
-                <td class="center-align">2665862003</td>
-                <td class="center-align">1-43381753475</td>
-                <td><strong>Mrs.Elamathy</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/elamathy.webp" alt="Mrs.Elamathy" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">7</td>
-                <td class="center-align">2616991995</td>
-                <td class="center-align">1-44049412885</td>
-                <td><strong>Ms.S.Hari Priya</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/hari-priya-s.webp" alt="Ms.S.Hari Priya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">8</td>
-                <td class="center-align">2624681996</td>
-                <td class="center-align">1-44749288819</td>
-                <td><strong>Mr.A.Harish</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/harish-a.webp" alt="Mr.A.Harish" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">9</td>
-                <td class="center-align">2633561994</td>
-                <td class="center-align">1-43381753862</td>
-                <td><strong>Mrs.M.Hemalatha</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/hemalatha-m.webp" alt="Mrs.M.Hemalatha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">10</td>
-                <td class="center-align">2694991996</td>
-                <td class="center-align">1-44749287882</td>
-                <td><strong>Mrs.J.Kiruba Sobana</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/kiruba-sobana-j.webp" alt="Mrs.J.Kiruba Sobana" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">11</td>
-                <td class="center-align">2632322003</td>
-                <td class="center-align">1-44749289092</td>
-                <td><strong>Ms.M.Madhuvarshini</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/madhuvarshini-m.webp" alt="Ms.M.Madhuvarshini" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">12</td>
-                <td class="center-align">2614141985</td>
-                <td class="center-align">1-44123595189</td>
-                <td><strong>Mr.Mathivanan</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/mathivanan.webp" alt="Mr.Mathivanan" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">13</td>
-                <td class="center-align">2619301973</td>
-                <td class="center-align">1-45332080520</td>
-                <td><strong>Mr.M.Mithun</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/mithun-m.webp" alt="Mr.M.Mithun" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">14</td>
-                <td class="center-align">2624761993</td>
-                <td class="center-align">1-4795532250</td>
-                <td><strong>Ms.A.Pavithra</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/pavithra-a.webp" alt="Ms.A.Pavithra" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">15</td>
-                <td class="center-align">2696691999</td>
-                <td class="center-align">1-44748929598</td>
-                <td><strong>Mrs.K.Sabitha</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/sabitha-k.webp" alt="Mrs.K.Sabitha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">16</td>
-                <td class="center-align">2662342003</td>
-                <td class="center-align">1-44073171792</td>
-                <td><strong>Ms.Sai Mounishadevi</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/sai-mounishadevi.webp" alt="Ms.Sai Mounishadevi" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">17</td>
-                <td class="center-align">2672221993</td>
-                <td class="center-align">1-46907261542</td>
-                <td><strong>Mrs.S.Saranya</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/saranya-s.webp" alt="Mrs.S.Saranya" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">18</td>
-                <td class="center-align">2620762006</td>
-                <td class="center-align">1-46905827844</td>
-                <td><strong>Mr.S.Siva</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/siva-s.webp" alt="Mr.S.Siva" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">19</td>
-                <td class="center-align">2659611993</td>
-                <td class="center-align">1-44816211538</td>
-                <td><strong>Ms.G.Sneka</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/sneka-g.webp" alt="Ms.G.Sneka" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">20</td>
-                <td class="center-align">2622411999</td>
-                <td class="center-align">1-4647070173</td>
-                <td><strong>Mr.N.Sri Thejas</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/sri-thejas-n.webp" alt="Mr.N.Sri Thejas" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">21</td>
-                <td class="center-align">2655071993</td>
-                <td class="center-align">1-47948889376</td>
-                <td><strong>Ms.J.Varshini</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/varshini-j.webp" alt="Ms.J.Varshini" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">22</td>
-                <td class="center-align">2677481993</td>
-                <td class="center-align">1-12145504746</td>
-                <td><strong>Mr.K.Vinoth</strong></td>
-                <td>Assistant Professor</td>
-                <td>UG-Cyber Security</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/cyber-faculty-images/vinoth-k.webp" alt="Mr.K.Vinoth" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2652411979</td>
+              <td class="center-align">1-5459701</td>
+              <td>Dr.Sureshu S</td>
+              <td>Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/sureshu-s.webp" alt="Dr.Sureshu S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2618791989</td>
+              <td class="center-align">1-3001825399</td>
+              <td>Mrs.Punnagai N</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/punnagai-n.webp" alt="Mrs.Punnagai N" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2685451991</td>
+              <td class="center-align">1-45332080443</td>
+              <td>Mr.Robert Kingsly S</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/robert-kingsly-s.webp" alt="Mr.Robert Kingsly S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2637121991</td>
+              <td class="center-align">1-9315017006</td>
+              <td>Mrs. Geetha S</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/geetha-s.webp" alt="Mrs. Geetha S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2633731993</td>
+              <td class="center-align">1-45332080396</td>
+              <td>Ms. Sneka G</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/sneka-g.webp" alt="Ms. Sneka G" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">6</td>
+              <td class="center-align">2653631986</td>
+              <td class="center-align">1-477234315</td>
+              <td>Mrs. Elamathy</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/elamathy.webp" alt="Mrs. Elamathy" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">7</td>
+              <td class="center-align">2683231993</td>
+              <td class="center-align">1-45332080373</td>
+              <td>Mr. Vinoth K</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/vinoth-k.webp" alt="Mr. Vinoth K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">8</td>
+              <td class="center-align">2630831993</td>
+              <td class="center-align">1-45332080413</td>
+              <td>Mrs.Pavithra A</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/pavithra-a.webp" alt="Mrs.Pavithra A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">9</td>
+              <td class="center-align">2675051989</td>
+              <td class="center-align">1-45332080384</td>
+              <td>Mr. Mathivanan</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/mathivanan.webp" alt="Mr. Mathivanan" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">10</td>
+              <td class="center-align">2667261990</td>
+              <td class="center-align">1-43735063646</td>
+              <td>Mr. Siva S</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/siva-s.webp" alt="Mr. Siva S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">11</td>
+              <td class="center-align">2676201999</td>
+              <td class="center-align">1-44744257943</td>
+              <td>Ms. Sabitha K</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/sabitha-k.webp" alt="Ms. Sabitha K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">12</td>
+              <td class="center-align">2649151995</td>
+              <td class="center-align">1-43369495275</td>
+              <td>Ms. Dhivya K</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/dhivya-k.webp" alt="Ms. Dhivya K" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">13</td>
+              <td class="center-align">2655361997</td>
+              <td class="center-align">1-11325016491</td>
+              <td>Ms.Varshini J</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/varshini-j.webp" alt="Ms.Varshini J" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">14</td>
+              <td class="center-align">2616212002</td>
+              <td class="center-align">1-45332080361</td>
+              <td>Ms. Hemalatha M</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/hemalatha-m.webp" alt="Ms. Hemalatha M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">15</td>
+              <td class="center-align">2684291989</td>
+              <td class="center-align">1-7815511958</td>
+              <td>Mrs. Saranya S</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/saranya-s.webp" alt="Mrs. Saranya S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">16</td>
+              <td class="center-align">2616751998</td>
+              <td class="center-align">1-4472401</td>
+              <td>Mr.Mithun M</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/mithun-m.webp" alt="Mr.Mithun M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">17</td>
+              <td class="center-align">2767232002</td>
+              <td class="center-align">1-47948880526</td>
+              <td>Mr. Harish A</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/harish-a.webp" alt="Mr. Harish A" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">18</td>
+              <td class="center-align">2751631989</td>
+              <td class="center-align">1-47948776632</td>
+              <td>Mrs. Kiruba Sobana J</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/kiruba-sobana-j.webp" alt="Mrs. Kiruba Sobana J" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">19</td>
+              <td class="center-align">2758941997</td>
+              <td class="center-align">1-11325602530</td>
+              <td>Mrs. Madhuvarshini M</td>
+              <td>Assistant Professor</td>
+              <td>Computer Science and Engineering (Cyber Security)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/madhuvarshini-m.webp" alt="Mrs. Madhuvarshini M" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">20</td>
+              <td class="center-align">2641772003</td>
+              <td class="center-align">1-45329672222</td>
+              <td>Ms. Sri Thejas N</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/sri-thejas-n.webp" alt="Ms. Sri Thejas N" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">21</td>
+              <td class="center-align">2627632002</td>
+              <td class="center-align">1-45329672233</td>
+              <td>Ms. Hari Priya S</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/hari-priya-s.webp" alt="Ms. Hari Priya S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">22</td>
+              <td class="center-align">2622212003</td>
+              <td class="center-align">1-47942539010</td>
+              <td>Ms. Sai Mounishadevi</td>
+              <td>Assistant Professor</td>
+              <td>General Engineering</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/cyber-faculty-images/sai-mounishadevi.webp" alt="Ms. Sai Mounishadevi" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,Feedback:`
         <h2 style="text-align: center; color: #167a39;"><u>FEEDBACK</u></h2>
@@ -7232,76 +7240,76 @@ const s=e=>e==="menu"?'<svg class="ui-icon-svg menu-svg" width="24" height="24" 
       `}},"VLSI Design":{courses:[["B.E - Electronics Engineering (VLSI Design and Technology)","60"],["M.E - VLSI Design","18"]],overview:"<p>The Department of VLSI Design and Technology specializes in semiconductor microelectronics, analog/digital CMOS integrated circuit design, FPGA synthesis, physical verification and System-on-Chip (SoC) architectures in state-of-the-art Advanced VLSI and Freescale laboratories.</p>",sectionsList:["About the Department","Why VLSI Design at SIET","Unique Facilities","Vision & Mission","Programme Educational Objectives","Faculty Profile","Curriculum","Feedback"],sections:{"Faculty Profile":`
         <h2 class="dept-faculty-title"><u>FACULTY LIST</u></h2>
         <div class="dept-table-wrapper">
-          <table class="dept-data-table faculty-profile-table">
-            <thead>
-              <tr>
-                <th style="width: 55px;" class="center-align">S.No</th>
-                <th style="width: 110px;" class="center-align">AU-FIN</th>
-                <th style="width: 130px;" class="center-align">AICTE ID</th>
-                <th>Name</th>
-                <th>Designation</th>
-                <th>Department</th>
-                <th style="width: 100px;" class="center-align">Photo<br><small style="font-size:11px; font-weight:normal;">(Passport Size)</small></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">1</td>
-                <td class="center-align">2631551974</td>
-                <td class="center-align">1-4533208160</td>
-                <td><strong>Dr.M.Thamarai</strong></td>
-                <td>Professor & Head</td>
-                <td>VLSI Design</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-vlsi-ug-new-faculty-images/m-thamarai.webp" alt="Dr.M.Thamarai" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">2</td>
-                <td class="center-align">2635961982</td>
-                <td class="center-align">1-3358044450</td>
-                <td><strong>Mrs.S.Jeevitha</strong></td>
-                <td>Assistant Professor</td>
-                <td>VLSI Design</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-vlsi-ug-new-faculty-images/jeevitha-s.webp" alt="Mrs.S.Jeevitha" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">3</td>
-                <td class="center-align">2626041989</td>
-                <td class="center-align">1-723065165</td>
-                <td><strong>Mrs.Padmapriya Kiruthika</strong></td>
-                <td>Assistant Professor</td>
-                <td>VLSI Design</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-vlsi-ug-new-faculty-images/padmapriya-kiruthika.webp" alt="Mrs.Padmapriya Kiruthika" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">4</td>
-                <td class="center-align">2628631990</td>
-                <td class="center-align">1-3654896395</td>
-                <td><strong>Mr.T.V.Pravin</strong></td>
-                <td>Assistant Professor</td>
-                <td>VLSI Design</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-vlsi-ug-new-faculty-images/pravin-tv.webp" alt="Mr.T.V.Pravin" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-              <tr>
-                <td class="center-align" style="font-weight: 600;">5</td>
-                <td class="center-align">2655941992</td>
-                <td class="center-align">1-1406772295</td>
-                <td><strong>Mrs.Priscilla Sophia</strong></td>
-                <td>Assistant Professor</td>
-                <td>VLSI Design</td>
-                <td class="center-align faculty-photo-cell">
-                  <img src="/faculty/ece-vlsi-ug-new-faculty-images/priscilla-sophia.webp" alt="Mrs.Priscilla Sophia" class="faculty-passport-img" loading="lazy" />
-                </td>
-              </tr>
-            </tbody>
-          </table>
+<table class="dept-data-table faculty-profile-table">
+          <thead>
+            <tr>
+              <th style="width: 55px;" class="center-align">S.No</th>
+              <th style="width: 110px;" class="center-align">AU-FIN</th>
+              <th style="width: 130px;" class="center-align">AICTE ID</th>
+              <th>Name</th>
+              <th>Designation</th>
+              <th>Department</th>
+              <th style="width: 100px;" class="center-align">Photo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center-align">1</td>
+              <td class="center-align">2680761970</td>
+              <td class="center-align">1-2680761970</td>
+              <td>Dr. M THAMARAI</td>
+              <td>Professor</td>
+              <td>Electronics Engineering (VLSI Design and Technology)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-vlsi-ug-new-faculty-images/m-thamarai.webp" alt="Dr. M THAMARAI" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">2</td>
+              <td class="center-align">2634781996</td>
+              <td class="center-align">1-44749745595</td>
+              <td>Ms. PRISCILLA SOPHIA</td>
+              <td>Assistant Professor</td>
+              <td>Electronics Engineering (VLSI Design and Technology)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-vlsi-ug-new-faculty-images/priscilla-sophia.webp" alt="Ms. PRISCILLA SOPHIA" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">3</td>
+              <td class="center-align">2696031992</td>
+              <td class="center-align">1-9484152262</td>
+              <td>Ms. JEEVITHA S</td>
+              <td>Assistant Professor</td>
+              <td>Electronics Engineering (VLSI Design and Technology)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-vlsi-ug-new-faculty-images/jeevitha-s.webp" alt="Ms. JEEVITHA S" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">4</td>
+              <td class="center-align">2675771988</td>
+              <td class="center-align">1-73398656402</td>
+              <td>Mrs. PADMAPRIYA KIRUTHIKA</td>
+              <td>Assistant Professor</td>
+              <td>Electronics Engineering (VLSI Design and Technology)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-vlsi-ug-new-faculty-images/padmapriya-kiruthika.webp" alt="Mrs. PADMAPRIYA KIRUTHIKA" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+            <tr>
+              <td class="center-align">5</td>
+              <td class="center-align">2694892001</td>
+              <td class="center-align">1-46885493263</td>
+              <td>Mr. PRAVIN TV</td>
+              <td>Assistant Professor</td>
+              <td>Electronics Engineering (VLSI Design and Technology)</td>
+              <td class="center-align faculty-photo-cell">
+                <img src="/faculty/ece-vlsi-ug-new-faculty-images/pravin-tv.webp" alt="Mr. PRAVIN TV" class="faculty-passport-img" loading="lazy" />
+              </td>
+            </tr>
+          </tbody>
+        </table>
         </div>
       `,"About the Department":`
         <div style="display: flex; justify-content: flex-end; margin-bottom: 20px;">
